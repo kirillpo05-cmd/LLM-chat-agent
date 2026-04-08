@@ -1,0 +1,5 @@
+flask
+nltk
+groq
+python-dotenv
+requests
