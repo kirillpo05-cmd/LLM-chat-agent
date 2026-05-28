@@ -17,6 +17,9 @@ class ContextWindowBuilder:
         # Bounded history: oldest entries are dropped automatically on overflow.
         self._history: deque = deque(maxlen=MAX_HISTORY_LENGTH)
 
+    def reset(self) -> None:
+        self._history.clear()
+
     def add_message(self, sender: str, message: str) -> None:
         # Store the raw message; preprocessing happens only for the current message.
         self._history.append({"sender": sender, "message": message})

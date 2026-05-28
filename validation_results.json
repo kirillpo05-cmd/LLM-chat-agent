@@ -1,0 +1,29 @@
+{
+  "has_question": {
+    "baseline": {
+      "precision": 0.8627,
+      "recall": 0.88,
+      "f1": 0.8713
+    },
+    "llm": {
+      "precision": 1.0,
+      "recall": 0.96,
+      "f1": 0.9796
+    }
+  },
+  "has_complex_content": {
+    "baseline": {
+      "precision": 0.875,
+      "recall": 0.98,
+      "f1": 0.9245
+    },
+    "llm": {
+      "precision": 1.0,
+      "recall": 0.98,
+      "f1": 0.9899
+    }
+  },
+  "answer_quality": {
+    "llm_avg_cosine_similarity": 0.8521
+  }
+}

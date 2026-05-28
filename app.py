@@ -19,6 +19,13 @@ def index():
     return render_template("index.html")
 
 
+@app.route("/reset", methods=["POST"])
+def reset():
+    context_builder.reset()
+    llm_processor._explained_terms.clear()
+    return jsonify({"status": "ok"})
+
+
 @app.route("/send", methods=["POST"])
 def send():
     data = request.get_json()
@@ -38,7 +45,7 @@ def send():
     # TODO: render the final annotation string
     annotation = annotation_renderer.render(llm_result)
 
-    return jsonify({})
+    return jsonify({"annotation": annotation})
 
 
 if __name__ == "__main__":

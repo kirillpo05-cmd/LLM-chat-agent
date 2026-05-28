@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LLM Chat Messenger</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .chat-container {
+      width: 540px;
+      height: 720px;
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .chat-header {
+      background: #4f46e5;
+      color: #fff;
+      padding: 16px 20px;
+      font-size: 16px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .message-group { display: flex; flex-direction: column; gap: 4px; }
+
+    .bubble-row {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+    }
+
+    .bubble-row.right { flex-direction: row-reverse; }
+
+    .avatar {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .avatar.a { background: #4f46e5; }
+    .avatar.b { background: #059669; }
+
+    .bubble {
+      max-width: 68%;
+      padding: 10px 14px;
+      border-radius: 18px;
+      font-size: 14px;
+      line-height: 1.45;
+      word-break: break-word;
+    }
+
+    .bubble.left {
+      background: #f1f0fb;
+      border-bottom-left-radius: 4px;
+      color: #1e1e2e;
+    }
+
+    .bubble.right {
+      background: #4f46e5;
+      border-bottom-right-radius: 4px;
+      color: #fff;
+    }
+
+    .sender-label {
+      font-size: 11px;
+      color: #8b8fa8;
+      margin-left: 40px;
+    }
+
+    .sender-label.right { text-align: right; margin-left: 0; margin-right: 40px; }
+
+    .annotation {
+      margin: 0 40px;
+      padding: 8px 12px;
+      background: #fef9c3;
+      border-left: 3px solid #eab308;
+      border-radius: 6px;
+      font-size: 12px;
+      color: #713f12;
+      line-height: 1.5;
+    }
+
+    .annotation .ann-tag {
+      font-weight: 700;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #92400e;
+      margin-bottom: 2px;
+    }
+
+    .annotation + .annotation { margin-top: 4px; }
+
+    .chat-input-area {
+      border-top: 1px solid #e5e7eb;
+      padding: 12px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .sender-select {
+      display: flex;
+      gap: 8px;
+    }
+
+    .sender-btn {
+      flex: 1;
+      padding: 6px;
+      border: 2px solid #e5e7eb;
+      border-radius: 8px;
+      background: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      color: #6b7280;
+    }
+
+    .sender-btn.active-a { border-color: #4f46e5; color: #4f46e5; background: #eef2ff; }
+    .sender-btn.active-b { border-color: #059669; color: #059669; background: #ecfdf5; }
+
+    .input-row {
+      display: flex;
+      gap: 8px;
+    }
+
+    #messageInput {
+      flex: 1;
+      padding: 10px 14px;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 10px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+
+    #messageInput:focus { border-color: #4f46e5; }
+
+    #sendBtn {
+      padding: 10px 18px;
+      background: #4f46e5;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s;
+    }
+
+    #sendBtn:hover { background: #4338ca; }
+    #sendBtn:disabled { background: #a5b4fc; cursor: default; }
+
+    .thinking {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      font-size: 13px;
+      color: #8b8fa8;
+    }
+
+    .dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #a5b4fc;
+      animation: bounce 1.2s infinite ease-in-out;
+    }
+    .dot:nth-child(2) { animation-delay: 0.2s; }
+    .dot:nth-child(3) { animation-delay: 0.4s; }
+
+    @keyframes bounce {
+      0%, 80%, 100% { transform: translateY(0); }
+      40% { transform: translateY(-6px); }
+    }
+  </style>
+</head>
+<body>
+<div class="chat-container">
+  <div class="chat-header">LLM Chat Messenger</div>
+  <div class="chat-messages" id="messages"></div>
+  <div class="chat-input-area">
+    <div class="sender-select">
+      <button class="sender-btn active-a" id="btnA" onclick="selectSender('User A')">User A</button>
+      <button class="sender-btn" id="btnB" onclick="selectSender('User B')">User B</button>
+    </div>
+    <div class="input-row">
+      <input id="messageInput" type="text" placeholder="Type a message…" autocomplete="off" />
+      <button id="sendBtn" onclick="sendMessage()">Send</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  fetch("/reset", { method: "POST" });
+
+  let currentSender = "User A";
+
+  function selectSender(sender) {
+    currentSender = sender;
+    document.getElementById("btnA").className = "sender-btn" + (sender === "User A" ? " active-a" : "");
+    document.getElementById("btnB").className = "sender-btn" + (sender === "User B" ? " active-b" : "");
+  }
+
+  document.getElementById("messageInput").addEventListener("keydown", e => {
+    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+  });
+
+  function sendMessage() {
+    const input = document.getElementById("messageInput");
+    const text = input.value.trim();
+    if (!text) return;
+
+    appendBubble(currentSender, text);
+    input.value = "";
+
+    const thinkingEl = appendThinking();
+    document.getElementById("sendBtn").disabled = true;
+
+    fetch("/send", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ sender: currentSender, message: text })
+    })
+    .then(r => r.json())
+    .then(data => {
+      thinkingEl.remove();
+      document.getElementById("sendBtn").disabled = false;
+      if (data.annotation) {
+        appendAnnotation(data.annotation);
+      }
+      scrollToBottom();
+    })
+    .catch(() => {
+      thinkingEl.remove();
+      document.getElementById("sendBtn").disabled = false;
+    });
+  }
+
+  function appendBubble(sender, text) {
+    const messages = document.getElementById("messages");
+    const isRight = sender === "User B";
+    const initial = sender === "User A" ? "A" : "B";
+    const avatarClass = sender === "User A" ? "a" : "b";
+
+    const group = document.createElement("div");
+    group.className = "message-group";
+
+    const label = document.createElement("div");
+    label.className = "sender-label" + (isRight ? " right" : "");
+    label.textContent = sender;
+
+    const row = document.createElement("div");
+    row.className = "bubble-row" + (isRight ? " right" : "");
+
+    const avatar = document.createElement("div");
+    avatar.className = `avatar ${avatarClass}`;
+    avatar.textContent = initial;
+
+    const bubble = document.createElement("div");
+    bubble.className = "bubble " + (isRight ? "right" : "left");
+    bubble.textContent = text;
+
+    row.appendChild(avatar);
+    row.appendChild(bubble);
+    group.appendChild(label);
+    group.appendChild(row);
+    messages.appendChild(group);
+    scrollToBottom();
+  }
+
+  function appendAnnotation(annotation) {
+    const messages = document.getElementById("messages");
+
+    if (annotation.question && annotation.question_answer) {
+      const el = document.createElement("div");
+      el.className = "annotation";
+      el.innerHTML = `<div class="ann-tag">Question detected</div>${escapeHtml(annotation.question_answer)}`;
+      messages.appendChild(el);
+    }
+
+    if (annotation.complex_content && annotation.complex_content_answer) {
+      const el = document.createElement("div");
+      el.className = "annotation";
+      el.innerHTML = `<div class="ann-tag">Complex term</div>${escapeHtml(annotation.complex_content_answer)}`;
+      messages.appendChild(el);
+    }
+  }
+
+  function appendThinking() {
+    const messages = document.getElementById("messages");
+    const el = document.createElement("div");
+    el.className = "thinking";
+    el.innerHTML = `<div class="dot"></div><div class="dot"></div><div class="dot"></div><span>Analyzing…</span>`;
+    messages.appendChild(el);
+    scrollToBottom();
+    return el;
+  }
+
+  function scrollToBottom() {
+    const messages = document.getElementById("messages");
+    messages.scrollTop = messages.scrollHeight;
+  }
+
+  function escapeHtml(str) {
+    return str.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  }
+</script>
+</body>
+</html>
