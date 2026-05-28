@@ -78,8 +78,7 @@ def _strip_code_fence(text: str) -> str:
 class LLMProcessor:
     """Sends structured prompts to Llama 3.3 70B with automatic provider fallback.
 
-    Primary provider: Groq API.
-    Fallback provider: Fireworks AI REST API.
+    Provider order: OpenRouter → Groq → Fireworks AI.
     On total failure, returns a safe default dict so downstream modules never break.
     """
 
@@ -123,16 +122,16 @@ class LLMProcessor:
             f"Current message to analyze:\n{current_message}"
         )
 
-        # Try Groq first, then OpenRouter, then Fireworks, then fall back to safe default.
-        result = self._call_groq(SYSTEM_PROMPT, user_prompt)
-        if result is not None:
-            self._last_provider = "groq"
-            self._update_explained_terms(result)
-            return result
-
+        # Try OpenRouter first, then Groq, then Fireworks, then fall back to safe default.
         result = self._call_openrouter(SYSTEM_PROMPT, user_prompt)
         if result is not None:
             self._last_provider = "openrouter"
+            self._update_explained_terms(result)
+            return result
+
+        result = self._call_groq(SYSTEM_PROMPT, user_prompt)
+        if result is not None:
+            self._last_provider = "groq"
             self._update_explained_terms(result)
             return result
 
