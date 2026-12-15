@@ -5,338 +5,671 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LLM Chat Messenger</title>
   <style>
+    /*
+      Margin notes: the chat is the page, the assistant writes in the margin.
+      A term it explains is marked in the message with the same highlighter
+      as the note's heading; hovering or focusing either one lights up both.
+    */
+    :root {
+      --paper: #EEF1F4;
+      --margin-paper: #F7F9FA;
+      --graphite: #1F2A37;
+      --muted: #566273;
+      --rule: #CBD3DC;
+      --ink: #2B4C7E;
+      --moss: #3F6B4F;
+      --moss-tint: #E1EBE4;
+      --marker: #E9D84A;
+      --marker-soft: rgba(233, 216, 74, 0.55);
+      --error: #B42318;
+
+      --chat-font: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+      --note-font: "Sitka Text", "Iowan Old Style", Georgia, serif;
+
+      --margin-width: 300px;
+    }
+
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
+    html, body { height: 100%; }
+
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #f0f2f5;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      height: 100vh;
+      font-family: var(--chat-font);
+      font-size: 15px;
+      line-height: 1.45;
+      color: var(--graphite);
+      background: var(--paper);
     }
 
-    .chat-container {
-      width: 540px;
-      height: 720px;
-      background: #fff;
-      border-radius: 16px;
-      box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+    button, input { font: inherit; color: inherit; }
+
+    :focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+
+    .app {
+      height: 100%;
+      max-width: 1120px;
+      margin: 0 auto;
       display: flex;
       flex-direction: column;
-      overflow: hidden;
+      background: var(--paper);
     }
 
-    .chat-header {
-      background: #4f46e5;
-      color: #fff;
-      padding: 16px 20px;
-      font-size: 16px;
+    /* ---- Header ---- */
+
+    header {
+      display: flex;
+      align-items: baseline;
+      gap: 20px;
+      padding: 18px 24px 14px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    h1 {
+      font-size: 17px;
       font-weight: 600;
-      letter-spacing: 0.3px;
+      letter-spacing: -0.01em;
     }
 
-    .chat-messages {
-      flex: 1;
-      overflow-y: auto;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
+    .new-chat {
+      border: none;
+      background: none;
+      color: var(--ink);
+      font-size: 13px;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      cursor: pointer;
     }
 
-    .message-group { display: flex; flex-direction: column; gap: 4px; }
-
-    .bubble-row {
-      display: flex;
-      align-items: flex-end;
-      gap: 8px;
-    }
-
-    .bubble-row.right { flex-direction: row-reverse; }
-
-    .avatar {
-      width: 32px;
-      height: 32px;
-      border-radius: 50%;
+    .model-status {
+      margin-left: auto;
       display: flex;
       align-items: center;
-      justify-content: center;
+      gap: 8px;
       font-size: 13px;
-      font-weight: 700;
-      color: #fff;
+      color: var(--muted);
+    }
+
+    .status-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--rule);
       flex-shrink: 0;
     }
+    .status-dot.ready { background: var(--moss); }
+    .status-dot.loading { background: var(--marker); animation: pulse 1.4s infinite ease-in-out; }
+    .status-dot.error { background: var(--error); }
 
-    .avatar.a { background: #4f46e5; }
-    .avatar.b { background: #059669; }
+    @keyframes pulse { 50% { opacity: 0.35; } }
 
-    .bubble {
-      max-width: 68%;
-      padding: 10px 14px;
-      border-radius: 18px;
-      font-size: 14px;
-      line-height: 1.45;
-      word-break: break-word;
+    /* ---- Conversation: messages on the left, notes in the margin ---- */
+
+    .conversation {
+      flex: 1;
+      overflow-y: auto;
+      padding: 20px 0 28px;
+      /* The margin column and its rule run the full height of the page. */
+      background:
+        linear-gradient(to left,
+          var(--margin-paper) var(--margin-width),
+          var(--rule) var(--margin-width),
+          var(--rule) calc(var(--margin-width) + 1px),
+          transparent calc(var(--margin-width) + 1px));
     }
 
-    .bubble.left {
-      background: #f1f0fb;
-      border-bottom-left-radius: 4px;
-      color: #1e1e2e;
+    .row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) var(--margin-width);
+      align-items: start;
     }
 
-    .bubble.right {
-      background: #4f46e5;
-      border-bottom-right-radius: 4px;
-      color: #fff;
-    }
-
-    .sender-label {
-      font-size: 11px;
-      color: #8b8fa8;
-      margin-left: 40px;
-    }
-
-    .sender-label.right { text-align: right; margin-left: 0; margin-right: 40px; }
-
-    .annotation {
-      margin: 0 40px;
-      padding: 8px 12px;
-      background: #fef9c3;
-      border-left: 3px solid #eab308;
-      border-radius: 6px;
-      font-size: 12px;
-      color: #713f12;
-      line-height: 1.5;
-    }
-
-    .annotation .ann-tag {
-      font-weight: 700;
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.5px;
-      color: #92400e;
-      margin-bottom: 2px;
-    }
-
-    .annotation + .annotation { margin-top: 4px; }
-
-    .chat-input-area {
-      border-top: 1px solid #e5e7eb;
-      padding: 12px 16px;
+    .message {
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      align-items: flex-start;
+      padding: 3px 32px 3px 24px;
     }
 
-    .sender-select {
-      display: flex;
-      gap: 8px;
-    }
+    .row.b .message { align-items: flex-end; }
 
-    .sender-btn {
-      flex: 1;
-      padding: 6px;
-      border: 2px solid #e5e7eb;
-      border-radius: 8px;
-      background: #fff;
+    .sender {
       font-size: 13px;
       font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s;
-      color: #6b7280;
+      color: var(--ink);
+      margin: 14px 4px 4px;
+    }
+    .row.b .sender { color: var(--moss); }
+
+    .bubble {
+      max-width: min(560px, 85%);
+      padding: 9px 14px 10px;
+      background: #FFFFFF;
+      border-radius: 14px 14px 14px 4px;
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      transition: box-shadow 120ms ease;
     }
 
-    .sender-btn.active-a { border-color: #4f46e5; color: #4f46e5; background: #eef2ff; }
-    .sender-btn.active-b { border-color: #059669; color: #059669; background: #ecfdf5; }
+    .row.b .bubble {
+      background: var(--moss-tint);
+      border-radius: 14px 14px 4px 14px;
+    }
 
-    .input-row {
+    .bubble.linked { box-shadow: 0 0 0 2px var(--marker); }
+
+    /* A term the margin explains: a highlighter stroke along the bottom of the word. */
+    mark.term {
+      color: inherit;
+      background: linear-gradient(transparent 60%, var(--marker-soft) 60%);
+      border-radius: 2px;
+      cursor: help;
+      transition: background-color 120ms ease;
+    }
+    mark.term.linked { background: var(--marker); }
+
+    /* ---- Margin notes ---- */
+
+    .margin {
+      padding: 3px 24px 3px 20px;
+      font-family: var(--note-font);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .row .margin:empty { padding: 0; }
+
+    .note { padding: 10px 0 4px; max-width: 34em; }
+
+    .row.has-sender .margin { padding-top: 22px; }
+
+    .note-head {
+      font-weight: 600;
+      margin-bottom: 1px;
+    }
+
+    .note.term .note-head span {
+      background: linear-gradient(transparent 60%, var(--marker-soft) 60%);
+      transition: background-color 120ms ease;
+    }
+    .note.term.linked .note-head span { background: var(--marker); }
+
+    .note.answer .note-head { color: var(--ink); }
+
+    .note.term { cursor: default; border-radius: 3px; }
+
+    .note.writing .note-body::after {
+      content: "";
+      display: inline-block;
+      width: 1px;
+      height: 1em;
+      margin-left: 2px;
+      vertical-align: -2px;
+      background: var(--graphite);
+      animation: caret 1s steps(1) infinite;
+    }
+    .note.writing { color: var(--muted); }
+
+    @keyframes caret { 50% { opacity: 0; } }
+
+    .note.error { color: var(--error); }
+    .note.error .note-head { color: var(--error); }
+
+    .reading {
+      padding-top: 10px;
+      font-style: italic;
+      color: var(--muted);
+    }
+
+    /* ---- Empty conversation ---- */
+
+    .empty {
+      max-width: 30em;
+      padding: 12vh 24px 0;
+      color: var(--muted);
+      font-size: 15px;
+    }
+    .empty strong { color: var(--graphite); font-weight: 600; }
+    .empty mark.term { cursor: default; }
+
+    /* ---- Composer ---- */
+
+    .composer {
       display: flex;
-      gap: 8px;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 24px 18px;
+      border-top: 1px solid var(--rule);
     }
+
+    .writer {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      border: none;
+      font-size: 13px;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .writer label { position: relative; }
+
+    .writer input {
+      position: absolute;
+      opacity: 0;
+      inset: 0;
+      cursor: pointer;
+    }
+
+    .writer .pick {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1.5px solid var(--rule);
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+      background: #FFFFFF;
+    }
+
+    .writer input:checked + .pick.a { border-color: var(--ink); background: var(--ink); color: #FFFFFF; }
+    .writer input:checked + .pick.b { border-color: var(--moss); background: var(--moss); color: #FFFFFF; }
+    .writer input:focus-visible + .pick { outline: 2px solid var(--ink); outline-offset: 2px; }
 
     #messageInput {
       flex: 1;
-      padding: 10px 14px;
-      border: 1.5px solid #e5e7eb;
+      min-width: 0;
+      height: 42px;
+      padding: 0 14px;
+      border: 1.5px solid var(--rule);
       border-radius: 10px;
-      font-size: 14px;
-      outline: none;
-      transition: border-color 0.15s;
+      background: #FFFFFF;
     }
-
-    #messageInput:focus { border-color: #4f46e5; }
+    #messageInput:focus { outline: none; border-color: var(--ink); }
 
     #sendBtn {
-      padding: 10px 18px;
-      background: #4f46e5;
-      color: #fff;
+      height: 42px;
+      padding: 0 20px;
       border: none;
       border-radius: 10px;
-      font-size: 14px;
+      background: var(--graphite);
+      color: #FFFFFF;
       font-weight: 600;
       cursor: pointer;
-      transition: background 0.15s;
+    }
+    #sendBtn:hover { background: var(--ink); }
+
+    .visually-hidden {
+      position: absolute;
+      width: 1px; height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
     }
 
-    #sendBtn:hover { background: #4338ca; }
-    #sendBtn:disabled { background: #a5b4fc; cursor: default; }
+    /* ---- Narrow screens: notes go under their message ---- */
 
-    .thinking {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      padding: 8px 14px;
-      font-size: 13px;
-      color: #8b8fa8;
+    @media (max-width: 760px) {
+      header { flex-wrap: wrap; gap: 4px 16px; padding: 14px 16px 12px; }
+      .model-status { margin-left: 0; width: 100%; order: 3; }
+      .conversation { background: none; }
+      .row { grid-template-columns: minmax(0, 1fr); }
+      .message { padding: 3px 16px; }
+      .margin { padding: 0 16px 0 28px; }
+      .row.has-sender .margin { padding-top: 0; }
+      .note { padding: 6px 0 2px 12px; border-left: 2px solid var(--rule); margin-top: 4px; }
+      .row.b .margin { padding-left: 16px; padding-right: 28px; }
+      .composer { flex-wrap: wrap; padding: 12px 16px 14px; }
+      #messageInput { flex-basis: 100%; order: 3; }
+      #sendBtn { order: 4; flex: 1; }
+      .writer { flex: 1; }
     }
 
-    .dot {
-      width: 6px; height: 6px;
-      border-radius: 50%;
-      background: #a5b4fc;
-      animation: bounce 1.2s infinite ease-in-out;
-    }
-    .dot:nth-child(2) { animation-delay: 0.2s; }
-    .dot:nth-child(3) { animation-delay: 0.4s; }
-
-    @keyframes bounce {
-      0%, 80%, 100% { transform: translateY(0); }
-      40% { transform: translateY(-6px); }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
     }
   </style>
 </head>
 <body>
-<div class="chat-container">
-  <div class="chat-header">LLM Chat Messenger</div>
-  <div class="chat-messages" id="messages"></div>
-  <div class="chat-input-area">
-    <div class="sender-select">
-      <button class="sender-btn active-a" id="btnA" onclick="selectSender('User A')">User A</button>
-      <button class="sender-btn" id="btnB" onclick="selectSender('User B')">User B</button>
+<div class="app">
+  <header>
+    <h1>LLM Chat Messenger</h1>
+    <button class="new-chat" id="newChat" type="button">New conversation</button>
+    <div class="model-status" role="status">
+      <span class="status-dot" id="statusDot"></span>
+      <span id="statusText">Checking the model</span>
     </div>
-    <div class="input-row">
-      <input id="messageInput" type="text" placeholder="Type a message…" autocomplete="off" />
-      <button id="sendBtn" onclick="sendMessage()">Send</button>
-    </div>
-  </div>
+  </header>
+
+  <main class="conversation" id="messages" role="log" aria-label="Conversation"></main>
+
+  <form class="composer" id="composer" autocomplete="off">
+    <fieldset class="writer">
+      <legend class="visually-hidden">Write as</legend>
+      <span aria-hidden="true">Write as</span>
+      <label><input type="radio" name="sender" value="User A" checked aria-label="User A" /><span class="pick a" aria-hidden="true">A</span></label>
+      <label><input type="radio" name="sender" value="User B" aria-label="User B" /><span class="pick b" aria-hidden="true">B</span></label>
+    </fieldset>
+    <label class="visually-hidden" for="messageInput">Message</label>
+    <input id="messageInput" type="text" placeholder="Message" maxlength="4000" />
+    <button id="sendBtn" type="submit">Send</button>
+  </form>
 </div>
 
 <script>
-  fetch("/reset", { method: "POST" });
-
-  let currentSender = "User A";
-
-  function selectSender(sender) {
-    currentSender = sender;
-    document.getElementById("btnA").className = "sender-btn" + (sender === "User A" ? " active-a" : "");
-    document.getElementById("btnB").className = "sender-btn" + (sender === "User B" ? " active-b" : "");
+  function newSessionId() {
+    return (window.crypto && crypto.randomUUID)
+      ? crypto.randomUUID()
+      : Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12);
   }
 
-  document.getElementById("messageInput").addEventListener("keydown", e => {
-    if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); sendMessage(); }
+  // Each tab (and each "New conversation") is its own conversation on the server.
+  let sessionId = newSessionId();
+  // Messages are analyzed one after another, in the order they were sent,
+  // while the chat stays free for typing.
+  let analysisQueue = Promise.resolve();
+  let statusTimer = null;
+  let lastStatus = null;
+  let lastSender = null;
+
+  const messages = document.getElementById("messages");
+  const input = document.getElementById("messageInput");
+
+  function currentSender() {
+    return document.querySelector('input[name="sender"]:checked').value;
+  }
+
+  // Alt+A / Alt+B switch the writer without leaving the message field.
+  document.addEventListener("keydown", e => {
+    if (!e.altKey) return;
+    const key = e.key.toLowerCase();
+    if (key === "a" || key === "b") {
+      e.preventDefault();
+      document.querySelector(`input[name="sender"][value="User ${key.toUpperCase()}"]`).checked = true;
+    }
   });
 
+  document.getElementById("composer").addEventListener("submit", e => {
+    e.preventDefault();
+    sendMessage();
+  });
+
+  document.getElementById("newChat").addEventListener("click", () => {
+    sessionId = newSessionId();
+    analysisQueue = Promise.resolve();
+    lastSender = null;
+    showEmpty();
+    input.focus();
+  });
+
+  function showEmpty() {
+    messages.replaceChildren();
+    const empty = document.createElement("div");
+    empty.className = "empty";
+    empty.id = "empty";
+    const lead = document.createElement("p");
+    lead.innerHTML = "<strong>Write as A or B.</strong> When a message asks a question or uses a " +
+      'term like <mark class="term">idempotency</mark>, a note appears in the margin.';
+    empty.appendChild(lead);
+    messages.appendChild(empty);
+  }
+
   function sendMessage() {
-    const input = document.getElementById("messageInput");
     const text = input.value.trim();
     if (!text) return;
-
-    appendBubble(currentSender, text);
+    const sender = currentSender();
+    const row = appendMessage(sender, text);
     input.value = "";
-
-    const thinkingEl = appendThinking();
-    document.getElementById("sendBtn").disabled = true;
-
-    fetch("/send", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ sender: currentSender, message: text })
-    })
-    .then(r => r.json())
-    .then(data => {
-      thinkingEl.remove();
-      document.getElementById("sendBtn").disabled = false;
-      if (data.annotation) {
-        appendAnnotation(data.annotation);
-      }
-      scrollToBottom();
-    })
-    .catch(() => {
-      thinkingEl.remove();
-      document.getElementById("sendBtn").disabled = false;
-    });
+    input.focus();
+    analysisQueue = analysisQueue.then(() => analyze(sender, text, row));
   }
 
-  function appendBubble(sender, text) {
-    const messages = document.getElementById("messages");
-    const isRight = sender === "User B";
-    const initial = sender === "User A" ? "A" : "B";
-    const avatarClass = sender === "User A" ? "a" : "b";
-
-    const group = document.createElement("div");
-    group.className = "message-group";
-
-    const label = document.createElement("div");
-    label.className = "sender-label" + (isRight ? " right" : "");
-    label.textContent = sender;
+  function appendMessage(sender, text) {
+    document.getElementById("empty")?.remove();
+    const isB = sender === "User B";
 
     const row = document.createElement("div");
-    row.className = "bubble-row" + (isRight ? " right" : "");
+    row.className = "row " + (isB ? "b" : "a");
 
-    const avatar = document.createElement("div");
-    avatar.className = `avatar ${avatarClass}`;
-    avatar.textContent = initial;
+    const message = document.createElement("div");
+    message.className = "message";
+    if (sender !== lastSender) {
+      const name = document.createElement("div");
+      name.className = "sender";
+      name.textContent = sender;
+      message.appendChild(name);
+      row.classList.add("has-sender");
+    }
+    lastSender = sender;
 
     const bubble = document.createElement("div");
-    bubble.className = "bubble " + (isRight ? "right" : "left");
+    bubble.className = "bubble";
     bubble.textContent = text;
+    message.appendChild(bubble);
 
-    row.appendChild(avatar);
-    row.appendChild(bubble);
-    group.appendChild(label);
-    group.appendChild(row);
-    messages.appendChild(group);
-    scrollToBottom();
+    const margin = document.createElement("aside");
+    margin.className = "margin";
+    margin.setAttribute("aria-label", `Notes on ${sender}'s message`);
+
+    const reading = document.createElement("div");
+    reading.className = "reading";
+    reading.textContent = "Waiting for the messages above";
+    margin.appendChild(reading);
+
+    row.append(message, margin);
+    row.bubble = bubble;
+    row.margin = margin;
+    row.text = text;
+    messages.appendChild(row);
+    scrollToBottom(true);
+    return row;
   }
 
-  function appendAnnotation(annotation) {
-    const messages = document.getElementById("messages");
+  async function analyze(sender, text, row) {
+    const preview = {};  // kind -> note shown while the model is writing
+    const reading = row.margin.querySelector(".reading");
+    if (reading) reading.textContent = "Reading…";
+    const clearPending = () => {
+      row.margin.querySelector(".reading")?.remove();
+      Object.values(preview).forEach(el => el.remove());
+    };
+    try {
+      const response = await fetch("/send_stream", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ session_id: sessionId, sender: sender, message: text })
+      });
+      if (!response.ok) {
+        const data = await response.json().catch(() => ({}));
+        clearPending();
+        appendError(row, data.error || `The server answered with error ${response.status}.`);
+        return;
+      }
 
+      let final = null;
+      for await (const event of readLines(response)) {
+        if (event.type === "partial") {
+          row.margin.querySelector(".reading")?.remove();
+          showPreview(row, preview, "answer", "Answer", event.question_answer);
+          showPreview(row, preview, "term", "Term", event.complex_content_answer);
+        } else if (event.type === "final") {
+          final = event;
+        }
+      }
+
+      // The final notes replace the preview (they may differ, e.g. after a language retry).
+      clearPending();
+      if (!final) {
+        appendError(row, "The answer was cut off. Send the message again.");
+      } else if (final.status === "unavailable") {
+        await refreshStatus();
+        appendError(row, "The language model did not answer. " + unavailableHint());
+      } else {
+        appendNotes(row, final.annotation);
+      }
+    } catch (err) {
+      clearPending();
+      appendError(row, "The chat server is not responding. Start it with python app.py.");
+    }
+  }
+
+  // Yields one parsed JSON object per line of a streamed response.
+  async function* readLines(response) {
+    const reader = response.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = "";
+    while (true) {
+      const { value, done } = await reader.read();
+      buffer += decoder.decode(value || new Uint8Array(), { stream: !done });
+      let newline;
+      while ((newline = buffer.indexOf("\n")) >= 0) {
+        const line = buffer.slice(0, newline).trim();
+        buffer = buffer.slice(newline + 1);
+        if (line) yield JSON.parse(line);
+      }
+      if (done) break;
+    }
+    if (buffer.trim()) yield JSON.parse(buffer);
+  }
+
+  function makeNote(kind, heading, text) {
+    const note = document.createElement("div");
+    note.className = "note " + kind;
+    const head = document.createElement("div");
+    head.className = "note-head";
+    const label = document.createElement("span");
+    label.textContent = heading;
+    head.appendChild(label);
+    const body = document.createElement("div");
+    body.className = "note-body";
+    body.textContent = text;
+    note.append(head, body);
+    return note;
+  }
+
+  function showPreview(row, preview, kind, heading, text) {
+    if (!text) return;
+    if (!preview[kind]) {
+      preview[kind] = makeNote(kind, heading, "");
+      preview[kind].classList.add("writing");
+      preview[kind].setAttribute("aria-hidden", "true");  // the final note is announced instead
+      row.margin.appendChild(preview[kind]);
+    }
+    preview[kind].querySelector(".note-body").textContent = text;
+    scrollToBottom(false);
+  }
+
+  // Notes go beside their own message, even if newer messages are already shown.
+  function appendNotes(row, annotation) {
+    if (!annotation) return;
     if (annotation.question && annotation.question_answer) {
-      const el = document.createElement("div");
-      el.className = "annotation";
-      el.innerHTML = `<div class="ann-tag">Question detected</div>${escapeHtml(annotation.question_answer)}`;
-      messages.appendChild(el);
+      const note = makeNote("answer", "Answer", annotation.question_answer);
+      linkOnHover(note, [row.bubble]);
+      row.margin.appendChild(note);
     }
-
     if (annotation.complex_content && annotation.complex_content_answer) {
-      const el = document.createElement("div");
-      el.className = "annotation";
-      el.innerHTML = `<div class="ann-tag">Complex term</div>${escapeHtml(annotation.complex_content_answer)}`;
-      messages.appendChild(el);
+      const terms = annotation.terms || [];
+      const note = makeNote("term", terms.length ? terms.join(", ") : "Term", annotation.complex_content_answer);
+      const marks = markTerms(row.bubble, row.text, terms);
+      linkOnHover(note, marks.length ? marks : [row.bubble]);
+      row.margin.appendChild(note);
     }
+    scrollToBottom(false);
   }
 
-  function appendThinking() {
-    const messages = document.getElementById("messages");
-    const el = document.createElement("div");
-    el.className = "thinking";
-    el.innerHTML = `<div class="dot"></div><div class="dot"></div><div class="dot"></div><span>Analyzing…</span>`;
-    messages.appendChild(el);
-    scrollToBottom();
-    return el;
+  function appendError(row, text) {
+    row.margin.appendChild(makeNote("error", "Not analyzed", text));
+    scrollToBottom(false);
   }
 
-  function scrollToBottom() {
-    const messages = document.getElementById("messages");
-    messages.scrollTop = messages.scrollHeight;
+  // Wraps each occurrence of the explained terms in the message with <mark>.
+  function markTerms(bubble, text, terms) {
+    const clean = terms.filter(t => t && t.trim()).sort((a, b) => b.length - a.length);
+    if (!clean.length) return [];
+    const escaped = clean.map(t => t.trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    const pattern = new RegExp(escaped.join("|"), "giu");
+
+    const parts = [];
+    let last = 0;
+    for (const match of text.matchAll(pattern)) {
+      if (match.index > last) parts.push(document.createTextNode(text.slice(last, match.index)));
+      const mark = document.createElement("mark");
+      mark.className = "term";
+      mark.textContent = match[0];
+      parts.push(mark);
+      last = match.index + match[0].length;
+    }
+    if (!parts.length) return [];
+    if (last < text.length) parts.push(document.createTextNode(text.slice(last)));
+    bubble.replaceChildren(...parts);
+    return Array.from(bubble.querySelectorAll("mark.term"));
   }
 
-  function escapeHtml(str) {
-    return str.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  // Hovering or focusing a note lights up what it is about, and the other way round.
+  function linkOnHover(note, targets) {
+    const all = [note, ...targets];
+    const on = () => all.forEach(el => el.classList.add("linked"));
+    const off = () => all.forEach(el => el.classList.remove("linked"));
+    note.tabIndex = 0;
+    for (const el of all) {
+      el.addEventListener("mouseenter", on);
+      el.addEventListener("mouseleave", off);
+    }
+    note.addEventListener("focus", on);
+    note.addEventListener("blur", off);
   }
+
+  // force: always scroll (own new message); otherwise only if the reader is near the bottom.
+  function scrollToBottom(force) {
+    const nearBottom = messages.scrollHeight - messages.scrollTop - messages.clientHeight < 160;
+    if (force || nearBottom) messages.scrollTop = messages.scrollHeight;
+  }
+
+  // ---- Model status in the header ----
+
+  function unavailableHint() {
+    if (!lastStatus) return "";
+    if (lastStatus.state === "unavailable") return "Start Ollama and send the message again.";
+    if (lastStatus.state === "missing") return `Download it with: ollama pull ${lastStatus.model}`;
+    return "";
+  }
+
+  function showStatus(status) {
+    lastStatus = status;
+    const model = status.model || "the model";
+    const views = {
+      ready:       ["ready",   `${model} is ready`],
+      loading:     ["loading", `Loading ${model}`],
+      not_loaded:  ["",        `${model} loads with the next message`],
+      unavailable: ["error",   "Ollama is not running"],
+      missing:     ["error",   `${model} is not downloaded`],
+      cloud:       ["ready",   status.model ? `${status.model} is ready` : `Cloud model: ${(status.providers || []).join(", ")}`],
+      server_down: ["error",   "The chat server is not responding"]
+    };
+    const [dotClass, label] = views[status.state] || ["error", "Unknown model state"];
+    document.getElementById("statusDot").className = "status-dot " + dotClass;
+    document.getElementById("statusText").textContent = label;
+  }
+
+  async function refreshStatus(path = "/status", method = "GET") {
+    clearTimeout(statusTimer);
+    let delay = 5000;
+    try {
+      const response = await fetch(path, { method });
+      const status = await response.json();
+      showStatus(status);
+      if (status.state === "ready" || status.state === "cloud") delay = 30000;
+    } catch (err) {
+      showStatus({ state: "server_down" });
+    }
+    statusTimer = setTimeout(() => refreshStatus(), delay);
+  }
+
+  showEmpty();
+  input.focus();
+  // Start loading the local model now, so the first message is not slow.
+  refreshStatus("/warmup", "POST");
 </script>
 </body>
 </html>
