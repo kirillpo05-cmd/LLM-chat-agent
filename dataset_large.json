@@ -1,0 +1,5885 @@
+[
+  {
+    "id": "en-001",
+    "language": "en",
+    "history": [],
+    "message": "hey",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-002",
+    "language": "en",
+    "history": [],
+    "message": "Morning!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-003",
+    "language": "en",
+    "history": [],
+    "message": "haha yes",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-004",
+    "language": "en",
+    "history": [],
+    "message": "ok cool",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-005",
+    "language": "en",
+    "history": [],
+    "message": "Thank you so much",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-006",
+    "language": "en",
+    "history": [],
+    "message": "np",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-007",
+    "language": "en",
+    "history": [],
+    "message": "Sounds good",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-008",
+    "language": "en",
+    "history": [],
+    "message": "lol same",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-009",
+    "language": "en",
+    "history": [],
+    "message": "Good night",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-010",
+    "language": "en",
+    "history": [],
+    "message": "Talk later",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-011",
+    "language": "en",
+    "history": [],
+    "message": "Sure thing",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-012",
+    "language": "en",
+    "history": [],
+    "message": "Congrats!!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-013",
+    "language": "en",
+    "history": [],
+    "message": "omg",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-014",
+    "language": "en",
+    "history": [],
+    "message": "yep",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-015",
+    "language": "en",
+    "history": [],
+    "message": "Cheers mate",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-016",
+    "language": "en",
+    "history": [],
+    "message": "Have a great weekend",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-017",
+    "language": "en",
+    "history": [],
+    "message": "Nice one",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-018",
+    "language": "en",
+    "history": [],
+    "message": "alright",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-019",
+    "language": "en",
+    "history": [],
+    "message": "Take care",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-020",
+    "language": "en",
+    "history": [],
+    "message": "Love that",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-021",
+    "language": "en",
+    "history": [],
+    "message": "Bless you",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-022",
+    "language": "en",
+    "history": [],
+    "message": "Fair enough",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-023",
+    "language": "en",
+    "history": [],
+    "message": "Hahaha no way",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-024",
+    "language": "en",
+    "history": [],
+    "message": "🙂",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-025",
+    "language": "en",
+    "history": [],
+    "message": "Got it, thanks",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-026",
+    "language": "en",
+    "history": [],
+    "message": "I'm stuck in traffic, will be 10 minutes late",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-027",
+    "language": "en",
+    "history": [],
+    "message": "Just got back from the gym",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-028",
+    "language": "en",
+    "history": [],
+    "message": "The meeting moved to Thursday",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-029",
+    "language": "en",
+    "history": [],
+    "message": "My mum is visiting this weekend",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-030",
+    "language": "en",
+    "history": [],
+    "message": "I finally finished the book you recommended",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-031",
+    "language": "en",
+    "history": [],
+    "message": "It's been raining all day here",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-032",
+    "language": "en",
+    "history": [],
+    "message": "We ordered pizza for dinner",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-033",
+    "language": "en",
+    "history": [],
+    "message": "The kids are asleep finally",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-034",
+    "language": "en",
+    "history": [],
+    "message": "I left my umbrella at your place",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-035",
+    "language": "en",
+    "history": [],
+    "message": "Train was cancelled again",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-036",
+    "language": "en",
+    "history": [],
+    "message": "I'm going to bed early tonight",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-037",
+    "language": "en",
+    "history": [],
+    "message": "The new cafe on the corner is really good",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-038",
+    "language": "en",
+    "history": [],
+    "message": "My phone battery is almost dead",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-039",
+    "language": "en",
+    "history": [],
+    "message": "I passed the driving test!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-040",
+    "language": "en",
+    "history": [],
+    "message": "Work was exhausting today",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-041",
+    "language": "en",
+    "history": [],
+    "message": "The package arrived this morning",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-042",
+    "language": "en",
+    "history": [],
+    "message": "I'll call you after lunch",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-043",
+    "language": "en",
+    "history": [],
+    "message": "We're painting the kitchen blue",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-044",
+    "language": "en",
+    "history": [],
+    "message": "The cat knocked over my plant again",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-045",
+    "language": "en",
+    "history": [],
+    "message": "Our flight lands at 7",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-046",
+    "language": "en",
+    "history": [],
+    "message": "I'm cooking lasagna tonight",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-047",
+    "language": "en",
+    "history": [],
+    "message": "Sorry, I was in a meeting",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-048",
+    "language": "en",
+    "history": [],
+    "message": "The concert was amazing",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-049",
+    "language": "en",
+    "history": [],
+    "message": "I booked the tickets for Saturday",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-050",
+    "language": "en",
+    "history": [],
+    "message": "My laptop is finally fixed",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-051",
+    "language": "en",
+    "history": [],
+    "message": "Shop closes at 8 today",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-052",
+    "language": "en",
+    "history": [],
+    "message": "I'm at the pharmacy now",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-053",
+    "language": "en",
+    "history": [],
+    "message": "Dad says hi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-054",
+    "language": "en",
+    "history": [],
+    "message": "Tomorrow I start the new job",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-055",
+    "language": "en",
+    "history": [],
+    "message": "The heating is broken again",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-056",
+    "language": "en",
+    "history": [],
+    "message": "I've been learning to play guitar",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-057",
+    "language": "en",
+    "history": [],
+    "message": "We need more milk",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-058",
+    "language": "en",
+    "history": [],
+    "message": "Bus 22 doesn't stop there anymore",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-059",
+    "language": "en",
+    "history": [],
+    "message": "I sent you the photos from the trip",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-060",
+    "language": "en",
+    "history": [],
+    "message": "My sister had a baby girl yesterday",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-061",
+    "language": "en",
+    "history": [],
+    "message": "Are you coming to the party on Friday?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-062",
+    "language": "en",
+    "history": [],
+    "message": "What time does the movie start?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-063",
+    "language": "en",
+    "history": [],
+    "message": "Can you pick up bread on the way home?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-064",
+    "language": "en",
+    "history": [],
+    "message": "How was your exam?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-065",
+    "language": "en",
+    "history": [],
+    "message": "Where did you park the car?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-066",
+    "language": "en",
+    "history": [],
+    "message": "Did you feed the dog?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-067",
+    "language": "en",
+    "history": [],
+    "message": "What's the capital of Canada?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-068",
+    "language": "en",
+    "history": [],
+    "message": "How long do you boil an egg for a soft yolk?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-069",
+    "language": "en",
+    "history": [],
+    "message": "Who won the match last night?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-070",
+    "language": "en",
+    "history": [],
+    "message": "Do you have the charger?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-071",
+    "language": "en",
+    "history": [],
+    "message": "When is your dentist appointment?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-072",
+    "language": "en",
+    "history": [],
+    "message": "Which train should I take to the airport?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-073",
+    "language": "en",
+    "history": [],
+    "message": "How tall is Mount Everest?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-074",
+    "language": "en",
+    "history": [],
+    "message": "Can I borrow your drill this weekend?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-075",
+    "language": "en",
+    "history": [],
+    "message": "What should we get Anna for her birthday?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-076",
+    "language": "en",
+    "history": [],
+    "message": "Is the pool open on Sundays?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-077",
+    "language": "en",
+    "history": [],
+    "message": "How many people are coming?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-078",
+    "language": "en",
+    "history": [],
+    "message": "Have you seen my keys?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-079",
+    "language": "en",
+    "history": [],
+    "message": "Why is the sky blue?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-080",
+    "language": "en",
+    "history": [],
+    "message": "What's the password for the wifi?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-081",
+    "language": "en",
+    "history": [],
+    "message": "How do I get to your place from the station?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-082",
+    "language": "en",
+    "history": [],
+    "message": "Did you like the movie?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-083",
+    "language": "en",
+    "history": [],
+    "message": "How much was the hotel?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-084",
+    "language": "en",
+    "history": [],
+    "message": "Should I bring anything?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-085",
+    "language": "en",
+    "history": [],
+    "message": "Is it going to rain tomorrow?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-086",
+    "language": "en",
+    "history": [],
+    "message": "Where do you want to eat?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-087",
+    "language": "en",
+    "history": [],
+    "message": "How old is your brother now?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-088",
+    "language": "en",
+    "history": [],
+    "message": "When does the shop open?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-089",
+    "language": "en",
+    "history": [],
+    "message": "What year did the Berlin Wall fall?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-090",
+    "language": "en",
+    "history": [],
+    "message": "Do penguins have knees?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-091",
+    "language": "en",
+    "history": [],
+    "message": "Could you send me the address?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-092",
+    "language": "en",
+    "history": [],
+    "message": "Who's driving tonight?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-093",
+    "language": "en",
+    "history": [],
+    "message": "How do you say thank you in Japanese?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-094",
+    "language": "en",
+    "history": [],
+    "message": "Are we still on for tennis?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-095",
+    "language": "en",
+    "history": [],
+    "message": "How far is it to the beach?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-096",
+    "language": "en",
+    "history": [],
+    "message": "I wonder if the bakery is open on Mondays",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-097",
+    "language": "en",
+    "history": [],
+    "message": "Let me know when you get home",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-098",
+    "language": "en",
+    "history": [],
+    "message": "Not sure what time the bus leaves",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-099",
+    "language": "en",
+    "history": [],
+    "message": "Tell me how the interview went",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-100",
+    "language": "en",
+    "history": [],
+    "message": "wanna grab a coffee later",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-101",
+    "language": "en",
+    "history": [],
+    "message": "r u free tmrw",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-102",
+    "language": "en",
+    "history": [],
+    "message": "Any idea how to get red wine out of a carpet",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-103",
+    "language": "en",
+    "history": [],
+    "message": "I'd love to know what you think about the plan",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-104",
+    "language": "en",
+    "history": [],
+    "message": "you coming or not",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-105",
+    "language": "en",
+    "history": [],
+    "message": "Can't remember how many eggs go into pancakes",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-106",
+    "language": "en",
+    "history": [],
+    "message": "Wondering whether to take the job or not, what would you do",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-107",
+    "language": "en",
+    "history": [],
+    "message": "tell me ur address pls",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-108",
+    "language": "en",
+    "history": [],
+    "message": "Do let me know if you need a lift",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-109",
+    "language": "en",
+    "history": [],
+    "message": "Curious how long the drive takes",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-110",
+    "language": "en",
+    "history": [],
+    "message": "Need to know by tonight if you're in",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-111",
+    "language": "en",
+    "history": [],
+    "message": "Who even does that?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-112",
+    "language": "en",
+    "history": [],
+    "message": "Can you believe this weather?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-113",
+    "language": "en",
+    "history": [],
+    "message": "Why does this always happen to me?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-114",
+    "language": "en",
+    "history": [],
+    "message": "Isn't it ironic?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-115",
+    "language": "en",
+    "history": [],
+    "message": "What could possibly go wrong",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-116",
+    "language": "en",
+    "history": [],
+    "message": "Who cares, right?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-117",
+    "language": "en",
+    "history": [],
+    "message": "How hard can it be?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-118",
+    "language": "en",
+    "history": [],
+    "message": "Are you kidding me?!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-119",
+    "language": "en",
+    "history": [],
+    "message": "The doctor said my ferritin is low",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-120",
+    "language": "en",
+    "history": [],
+    "message": "We're moving the backend to Kubernetes next quarter",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-121",
+    "language": "en",
+    "history": [],
+    "message": "Our app finally passed the SOC 2 audit",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-122",
+    "language": "en",
+    "history": [],
+    "message": "The lawyer mentioned something about a force majeure clause",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-123",
+    "language": "en",
+    "history": [],
+    "message": "My grandma has macular degeneration",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-124",
+    "language": "en",
+    "history": [],
+    "message": "I'm reading about quantum entanglement",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-125",
+    "language": "en",
+    "history": [],
+    "message": "They found a race condition in the payment service",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-126",
+    "language": "en",
+    "history": [],
+    "message": "The bank offered me a variable-rate mortgage tied to EURIBOR",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-127",
+    "language": "en",
+    "history": [],
+    "message": "We use sharding to split the database",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-128",
+    "language": "en",
+    "history": [],
+    "message": "My knee MRI showed a meniscus tear",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-129",
+    "language": "en",
+    "history": [],
+    "message": "The company did a reverse stock split",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-130",
+    "language": "en",
+    "history": [],
+    "message": "The plants have chlorosis, the leaves are yellow",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-131",
+    "language": "en",
+    "history": [],
+    "message": "I'm learning about Bayesian inference",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-132",
+    "language": "en",
+    "history": [],
+    "message": "Our API uses OAuth 2.0 with PKCE",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-133",
+    "language": "en",
+    "history": [],
+    "message": "She has celiac disease so no gluten",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-134",
+    "language": "en",
+    "history": [],
+    "message": "The startup is doing a SAFE round",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-135",
+    "language": "en",
+    "history": [],
+    "message": "The car needs a new catalytic converter",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-136",
+    "language": "en",
+    "history": [],
+    "message": "My dog got diagnosed with hip dysplasia",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-137",
+    "language": "en",
+    "history": [],
+    "message": "We switched to event sourcing for the orders",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-138",
+    "language": "en",
+    "history": [],
+    "message": "The judge issued an injunction",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-139",
+    "language": "en",
+    "history": [],
+    "message": "The bread needs a longer autolyse",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-140",
+    "language": "en",
+    "history": [],
+    "message": "Our ETF tracks the MSCI World",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-141",
+    "language": "en",
+    "history": [],
+    "message": "The building has asbestos insulation",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-142",
+    "language": "en",
+    "history": [],
+    "message": "I got a vasovagal reaction during the blood test",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-143",
+    "language": "en",
+    "history": [],
+    "message": "The model overfits on the training data",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-144",
+    "language": "en",
+    "history": [],
+    "message": "The contract has a non-compete clause for two years",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-145",
+    "language": "en",
+    "history": [],
+    "message": "My tomato plants have blossom end rot",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-146",
+    "language": "en",
+    "history": [],
+    "message": "We added a CDN in front of the site",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-147",
+    "language": "en",
+    "history": [],
+    "message": "The doctor prescribed a statin for my cholesterol",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-148",
+    "language": "en",
+    "history": [],
+    "message": "The ship uses an LNG engine",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-149",
+    "language": "en",
+    "history": [],
+    "message": "I'll send you the PDF tonight",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-150",
+    "language": "en",
+    "history": [],
+    "message": "My email is not working",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-151",
+    "language": "en",
+    "history": [],
+    "message": "Just restart the router",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-152",
+    "language": "en",
+    "history": [],
+    "message": "Download the app and log in",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-153",
+    "language": "en",
+    "history": [],
+    "message": "I'll text you the link",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-154",
+    "language": "en",
+    "history": [],
+    "message": "The Wi-Fi is slow today",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-155",
+    "language": "en",
+    "history": [],
+    "message": "Put it in the shared Google Drive folder",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-156",
+    "language": "en",
+    "history": [],
+    "message": "My phone needs an update",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-157",
+    "language": "en",
+    "history": [],
+    "message": "I posted it on Instagram",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-158",
+    "language": "en",
+    "history": [],
+    "message": "Charge the laptop first",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-159",
+    "language": "en",
+    "history": [],
+    "message": "What is a blockchain?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-160",
+    "language": "en",
+    "history": [],
+    "message": "What does GDPR mean?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-161",
+    "language": "en",
+    "history": [],
+    "message": "What's an index fund?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-162",
+    "language": "en",
+    "history": [],
+    "message": "What is a microservice?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-163",
+    "language": "en",
+    "history": [],
+    "message": "What exactly is tinnitus?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-164",
+    "language": "en",
+    "history": [],
+    "message": "What's a Roth IRA?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-165",
+    "language": "en",
+    "history": [],
+    "message": "What does idempotent mean?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-166",
+    "language": "en",
+    "history": [],
+    "message": "What is sous vide?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-167",
+    "language": "en",
+    "history": [],
+    "message": "What's a VPN?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-168",
+    "language": "en",
+    "history": [],
+    "message": "What is a black hole?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-169",
+    "language": "en",
+    "history": [],
+    "message": "What's a escrow account",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-170",
+    "language": "en",
+    "history": [],
+    "message": "What is herd immunity?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-171",
+    "language": "en",
+    "history": [],
+    "message": "whats a hash function",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-172",
+    "language": "en",
+    "history": [],
+    "message": "Can you explain what a deductible is?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-173",
+    "language": "en",
+    "history": [],
+    "message": "What does \"amortization\" mean?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-174",
+    "language": "en",
+    "history": [],
+    "message": "Should I worry if my TSH is 6?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-175",
+    "language": "en",
+    "history": [],
+    "message": "Is a 401k better than an IRA for me?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-176",
+    "language": "en",
+    "history": [],
+    "message": "Can I run Docker on a Raspberry Pi?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-177",
+    "language": "en",
+    "history": [],
+    "message": "Does ibuprofen interact with SSRIs?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-178",
+    "language": "en",
+    "history": [],
+    "message": "Would a heat pump work in our old house?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-179",
+    "language": "en",
+    "history": [],
+    "message": "Should we use GraphQL or REST for the new app?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-180",
+    "language": "en",
+    "history": [],
+    "message": "Is it safe to take melatonin every night?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-181",
+    "language": "en",
+    "history": [],
+    "message": "Do you think the Fed will cut rates?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-182",
+    "language": "en",
+    "history": [],
+    "message": "Can a landlord keep the security deposit for normal wear and tear?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-183",
+    "language": "en",
+    "history": [],
+    "message": "Is my RAM the bottleneck or the GPU?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-184",
+    "language": "en",
+    "history": [],
+    "message": "Did they fix the memory leak in the parser?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-185",
+    "language": "en",
+    "history": [],
+    "message": "Is the PSA test reliable?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-186",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "I ran 13 km this morning"
+      },
+      {
+        "sender": "User B",
+        "message": "Wow nice"
+      }
+    ],
+    "message": "How long did it take?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-187",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "We're moving to Kubernetes"
+      }
+    ],
+    "message": "Why?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-188",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Got the job offer from the bank!"
+      },
+      {
+        "sender": "User B",
+        "message": "Congrats!!"
+      }
+    ],
+    "message": "What's the salary?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-189",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "My cousin has lupus"
+      },
+      {
+        "sender": "User B",
+        "message": "Oh no"
+      }
+    ],
+    "message": "What does that mean exactly?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-190",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "The trip to Rome was amazing"
+      }
+    ],
+    "message": "When did you get back?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-191",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "I bought a new car"
+      },
+      {
+        "sender": "User A",
+        "message": "Which one?"
+      },
+      {
+        "sender": "User B",
+        "message": "A Tesla Model 3"
+      }
+    ],
+    "message": "how much was it",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-192",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "We had to cancel the wedding venue"
+      }
+    ],
+    "message": "why",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-193",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Did you see the Eiffel Tower?"
+      },
+      {
+        "sender": "User A",
+        "message": "Yes, from the hotel window"
+      }
+    ],
+    "message": "When was it built?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-194",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "I'm learning Rust"
+      },
+      {
+        "sender": "User B",
+        "message": "Cool"
+      }
+    ],
+    "message": "is it hard?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-195",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Our team uses Scrum"
+      }
+    ],
+    "message": "What's a sprint then?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-196",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "I'm thinking of buying an air fryer"
+      },
+      {
+        "sender": "User A",
+        "message": "I have one"
+      }
+    ],
+    "message": "is it worth it?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-197",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "The doctor said it's tachycardia"
+      },
+      {
+        "sender": "User B",
+        "message": "Is that serious?"
+      },
+      {
+        "sender": "User A",
+        "message": "Not really, she said"
+      }
+    ],
+    "message": "so what is it?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-198",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "We switched the queue to Kafka"
+      },
+      {
+        "sender": "User B",
+        "message": "Did it help?"
+      },
+      {
+        "sender": "User A",
+        "message": "Yes, way fewer lost events"
+      }
+    ],
+    "message": "And how long did the migration take?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-199",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "I bought shares of Nvidia"
+      },
+      {
+        "sender": "User B",
+        "message": "When?"
+      },
+      {
+        "sender": "User A",
+        "message": "In January"
+      }
+    ],
+    "message": "Are they up?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "en-200",
+    "language": "en",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Meet at the usual place?"
+      }
+    ],
+    "message": "where's that again",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-001",
+    "language": "ru",
+    "history": [],
+    "message": "привет",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-002",
+    "language": "ru",
+    "history": [],
+    "message": "Доброе утро!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-003",
+    "language": "ru",
+    "history": [],
+    "message": "ахах да",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-004",
+    "language": "ru",
+    "history": [],
+    "message": "ок",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-005",
+    "language": "ru",
+    "history": [],
+    "message": "Спасибо огромное",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-006",
+    "language": "ru",
+    "history": [],
+    "message": "не за что",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-007",
+    "language": "ru",
+    "history": [],
+    "message": "Звучит отлично",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-008",
+    "language": "ru",
+    "history": [],
+    "message": "ну да",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-009",
+    "language": "ru",
+    "history": [],
+    "message": "Спокойной ночи",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-010",
+    "language": "ru",
+    "history": [],
+    "message": "давай, до связи",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-011",
+    "language": "ru",
+    "history": [],
+    "message": "ладно",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-012",
+    "language": "ru",
+    "history": [],
+    "message": "Поздравляю!!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-013",
+    "language": "ru",
+    "history": [],
+    "message": "ого",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-014",
+    "language": "ru",
+    "history": [],
+    "message": "ага",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-015",
+    "language": "ru",
+    "history": [],
+    "message": "Хорошего вечера",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-016",
+    "language": "ru",
+    "history": [],
+    "message": "класс",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-017",
+    "language": "ru",
+    "history": [],
+    "message": "понятно",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-018",
+    "language": "ru",
+    "history": [],
+    "message": "Береги себя",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-019",
+    "language": "ru",
+    "history": [],
+    "message": "Обожаю",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-020",
+    "language": "ru",
+    "history": [],
+    "message": "будь здоров",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-021",
+    "language": "ru",
+    "history": [],
+    "message": "согласен",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-022",
+    "language": "ru",
+    "history": [],
+    "message": "ахахах ну ты даёшь",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-023",
+    "language": "ru",
+    "history": [],
+    "message": "🙂",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-024",
+    "language": "ru",
+    "history": [],
+    "message": "ясно, спасибо",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-025",
+    "language": "ru",
+    "history": [],
+    "message": "на связи",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-026",
+    "language": "ru",
+    "history": [],
+    "message": "Стою в пробке, опоздаю минут на десять",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-027",
+    "language": "ru",
+    "history": [],
+    "message": "Только что вернулся из спортзала",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-028",
+    "language": "ru",
+    "history": [],
+    "message": "Совещание перенесли на четверг",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-029",
+    "language": "ru",
+    "history": [],
+    "message": "На выходных приезжает мама",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-030",
+    "language": "ru",
+    "history": [],
+    "message": "Наконец дочитал книгу, которую ты советовал",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-031",
+    "language": "ru",
+    "history": [],
+    "message": "Тут весь день дождь",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-032",
+    "language": "ru",
+    "history": [],
+    "message": "Мы заказали пиццу на ужин",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-033",
+    "language": "ru",
+    "history": [],
+    "message": "Дети наконец уснули",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-034",
+    "language": "ru",
+    "history": [],
+    "message": "Я забыл у тебя зонт",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-035",
+    "language": "ru",
+    "history": [],
+    "message": "Электричку опять отменили",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-036",
+    "language": "ru",
+    "history": [],
+    "message": "Сегодня лягу пораньше",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-037",
+    "language": "ru",
+    "history": [],
+    "message": "Новое кафе на углу очень неплохое",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-038",
+    "language": "ru",
+    "history": [],
+    "message": "У меня телефон почти сел",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-039",
+    "language": "ru",
+    "history": [],
+    "message": "Я сдал на права!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-040",
+    "language": "ru",
+    "history": [],
+    "message": "Сегодня на работе был ад",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-041",
+    "language": "ru",
+    "history": [],
+    "message": "Посылка пришла утром",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-042",
+    "language": "ru",
+    "history": [],
+    "message": "Позвоню после обеда",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-043",
+    "language": "ru",
+    "history": [],
+    "message": "Красим кухню в синий",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-044",
+    "language": "ru",
+    "history": [],
+    "message": "Кот опять уронил цветок",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-045",
+    "language": "ru",
+    "history": [],
+    "message": "Самолёт садится в семь",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-046",
+    "language": "ru",
+    "history": [],
+    "message": "Сегодня готовлю лазанью",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-047",
+    "language": "ru",
+    "history": [],
+    "message": "Извини, был на совещании",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-048",
+    "language": "ru",
+    "history": [],
+    "message": "Концерт был потрясающий",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-049",
+    "language": "ru",
+    "history": [],
+    "message": "Взял билеты на субботу",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-050",
+    "language": "ru",
+    "history": [],
+    "message": "Ноутбук наконец починили",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-051",
+    "language": "ru",
+    "history": [],
+    "message": "Магазин сегодня до восьми",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-052",
+    "language": "ru",
+    "history": [],
+    "message": "Я в аптеке",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-053",
+    "language": "ru",
+    "history": [],
+    "message": "Папа передаёт привет",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-054",
+    "language": "ru",
+    "history": [],
+    "message": "Завтра выхожу на новую работу",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-055",
+    "language": "ru",
+    "history": [],
+    "message": "Опять отключили отопление",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-056",
+    "language": "ru",
+    "history": [],
+    "message": "Учусь играть на гитаре",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-057",
+    "language": "ru",
+    "history": [],
+    "message": "Закончилось молоко",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-058",
+    "language": "ru",
+    "history": [],
+    "message": "Двадцать второй автобус там больше не останавливается",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-059",
+    "language": "ru",
+    "history": [],
+    "message": "Скинул тебе фотки с поездки",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-060",
+    "language": "ru",
+    "history": [],
+    "message": "У сестры вчера родилась дочка",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-061",
+    "language": "ru",
+    "history": [],
+    "message": "Ты придёшь в пятницу на вечеринку?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-062",
+    "language": "ru",
+    "history": [],
+    "message": "Во сколько начинается фильм?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-063",
+    "language": "ru",
+    "history": [],
+    "message": "Купишь хлеб по дороге домой?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-064",
+    "language": "ru",
+    "history": [],
+    "message": "Как прошёл экзамен?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-065",
+    "language": "ru",
+    "history": [],
+    "message": "Где ты оставил машину?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-066",
+    "language": "ru",
+    "history": [],
+    "message": "Ты покормил собаку?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-067",
+    "language": "ru",
+    "history": [],
+    "message": "Какая столица Канады?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-068",
+    "language": "ru",
+    "history": [],
+    "message": "Сколько варить яйцо всмятку?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-069",
+    "language": "ru",
+    "history": [],
+    "message": "Кто вчера выиграл матч?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-070",
+    "language": "ru",
+    "history": [],
+    "message": "У тебя есть зарядка?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-071",
+    "language": "ru",
+    "history": [],
+    "message": "Когда у тебя стоматолог?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-072",
+    "language": "ru",
+    "history": [],
+    "message": "На какую электричку садиться до аэропорта?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-073",
+    "language": "ru",
+    "history": [],
+    "message": "Какая высота у Эвереста?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-074",
+    "language": "ru",
+    "history": [],
+    "message": "Можно взять у тебя дрель на выходные?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-075",
+    "language": "ru",
+    "history": [],
+    "message": "Что подарим Ане на день рождения?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-076",
+    "language": "ru",
+    "history": [],
+    "message": "Бассейн по воскресеньям работает?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-077",
+    "language": "ru",
+    "history": [],
+    "message": "Сколько человек придёт?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-078",
+    "language": "ru",
+    "history": [],
+    "message": "Ты не видел мои ключи?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-079",
+    "language": "ru",
+    "history": [],
+    "message": "Почему небо синее?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-080",
+    "language": "ru",
+    "history": [],
+    "message": "Какой пароль от вайфая?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-081",
+    "language": "ru",
+    "history": [],
+    "message": "Как до тебя дойти от вокзала?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-082",
+    "language": "ru",
+    "history": [],
+    "message": "Тебе понравился фильм?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-083",
+    "language": "ru",
+    "history": [],
+    "message": "Сколько стоил отель?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-084",
+    "language": "ru",
+    "history": [],
+    "message": "Мне что-нибудь взять с собой?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-085",
+    "language": "ru",
+    "history": [],
+    "message": "Завтра будет дождь?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-086",
+    "language": "ru",
+    "history": [],
+    "message": "Где поедим?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-087",
+    "language": "ru",
+    "history": [],
+    "message": "Сколько сейчас твоему брату?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-088",
+    "language": "ru",
+    "history": [],
+    "message": "Во сколько открывается магазин?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-089",
+    "language": "ru",
+    "history": [],
+    "message": "В каком году пала Берлинская стена?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-090",
+    "language": "ru",
+    "history": [],
+    "message": "А у пингвинов есть колени?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-091",
+    "language": "ru",
+    "history": [],
+    "message": "Скинешь адрес?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-092",
+    "language": "ru",
+    "history": [],
+    "message": "Кто сегодня за рулём?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-093",
+    "language": "ru",
+    "history": [],
+    "message": "Как по-японски «спасибо»?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-094",
+    "language": "ru",
+    "history": [],
+    "message": "Теннис в силе?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-095",
+    "language": "ru",
+    "history": [],
+    "message": "Далеко до пляжа?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-096",
+    "language": "ru",
+    "history": [],
+    "message": "Интересно, булочная по понедельникам работает",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-097",
+    "language": "ru",
+    "history": [],
+    "message": "Напиши, когда будешь дома",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-098",
+    "language": "ru",
+    "history": [],
+    "message": "Не знаю, во сколько уходит автобус",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-099",
+    "language": "ru",
+    "history": [],
+    "message": "Расскажи, как прошло собеседование",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-100",
+    "language": "ru",
+    "history": [],
+    "message": "го кофе попьём попозже",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-101",
+    "language": "ru",
+    "history": [],
+    "message": "ты завтра свободен",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-102",
+    "language": "ru",
+    "history": [],
+    "message": "Без понятия, как отстирать вино с ковра",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-103",
+    "language": "ru",
+    "history": [],
+    "message": "Хочу узнать, что ты думаешь про этот план",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-104",
+    "language": "ru",
+    "history": [],
+    "message": "ты идёшь или нет",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-105",
+    "language": "ru",
+    "history": [],
+    "message": "Не помню, сколько яиц нужно на блины",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-106",
+    "language": "ru",
+    "history": [],
+    "message": "Думаю, брать эту работу или нет, ты бы что сделал",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-107",
+    "language": "ru",
+    "history": [],
+    "message": "скинь адрес плиз",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-108",
+    "language": "ru",
+    "history": [],
+    "message": "Дай знать, если тебя подвезти",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-109",
+    "language": "ru",
+    "history": [],
+    "message": "Интересно, сколько ехать на машине",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-110",
+    "language": "ru",
+    "history": [],
+    "message": "Нужно до вечера понять, ты с нами или нет",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-111",
+    "language": "ru",
+    "history": [],
+    "message": "Ну кто так делает?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-112",
+    "language": "ru",
+    "history": [],
+    "message": "Ты видел эту погоду?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-113",
+    "language": "ru",
+    "history": [],
+    "message": "Почему это всегда случается со мной?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-114",
+    "language": "ru",
+    "history": [],
+    "message": "Ну не смешно ли?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-115",
+    "language": "ru",
+    "history": [],
+    "message": "Что может пойти не так",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-116",
+    "language": "ru",
+    "history": [],
+    "message": "Да кому это надо?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-117",
+    "language": "ru",
+    "history": [],
+    "message": "Ну насколько это может быть сложно?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-118",
+    "language": "ru",
+    "history": [],
+    "message": "Ты издеваешься?!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-119",
+    "language": "ru",
+    "history": [],
+    "message": "Врач сказал, что у меня низкий ферритин",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-120",
+    "language": "ru",
+    "history": [],
+    "message": "В следующем квартале переносим бэкенд в Kubernetes",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-121",
+    "language": "ru",
+    "history": [],
+    "message": "Наше приложение наконец прошло аудит SOC 2",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-122",
+    "language": "ru",
+    "history": [],
+    "message": "Юрист что-то говорил про форс-мажорную оговорку",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-123",
+    "language": "ru",
+    "history": [],
+    "message": "У бабушки макулярная дегенерация",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-124",
+    "language": "ru",
+    "history": [],
+    "message": "Читаю про квантовую запутанность",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-125",
+    "language": "ru",
+    "history": [],
+    "message": "В платёжном сервисе нашли состояние гонки",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-126",
+    "language": "ru",
+    "history": [],
+    "message": "Банк предложил ипотеку с плавающей ставкой, привязанной к ключевой",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-127",
+    "language": "ru",
+    "history": [],
+    "message": "Мы шардируем базу данных",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-128",
+    "language": "ru",
+    "history": [],
+    "message": "МРТ колена показало разрыв мениска",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-129",
+    "language": "ru",
+    "history": [],
+    "message": "Компания провела обратный сплит акций",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-130",
+    "language": "ru",
+    "history": [],
+    "message": "У рассады хлороз, листья желтеют",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-131",
+    "language": "ru",
+    "history": [],
+    "message": "Разбираюсь в байесовском выводе",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-132",
+    "language": "ru",
+    "history": [],
+    "message": "Наш API работает через OAuth 2.0 с PKCE",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-133",
+    "language": "ru",
+    "history": [],
+    "message": "У неё целиакия, так что без глютена",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-134",
+    "language": "ru",
+    "history": [],
+    "message": "Стартап поднимает раунд через конвертируемый заём",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-135",
+    "language": "ru",
+    "history": [],
+    "message": "Машине нужен новый катализатор",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-136",
+    "language": "ru",
+    "history": [],
+    "message": "У собаки нашли дисплазию тазобедренного сустава",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-137",
+    "language": "ru",
+    "history": [],
+    "message": "Для заказов перешли на event sourcing",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-138",
+    "language": "ru",
+    "history": [],
+    "message": "Суд наложил обеспечительные меры",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-139",
+    "language": "ru",
+    "history": [],
+    "message": "Тесту нужен более долгий автолиз",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-140",
+    "language": "ru",
+    "history": [],
+    "message": "Наш ETF следует за индексом MSCI World",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-141",
+    "language": "ru",
+    "history": [],
+    "message": "В доме утеплитель с асбестом",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-142",
+    "language": "ru",
+    "history": [],
+    "message": "На анализе крови у меня была вазовагальная реакция",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-143",
+    "language": "ru",
+    "history": [],
+    "message": "Модель переобучается на тренировочных данных",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-144",
+    "language": "ru",
+    "history": [],
+    "message": "В договоре неконкурентная оговорка на два года",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-145",
+    "language": "ru",
+    "history": [],
+    "message": "У помидоров вершинная гниль",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-146",
+    "language": "ru",
+    "history": [],
+    "message": "Поставили CDN перед сайтом",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-147",
+    "language": "ru",
+    "history": [],
+    "message": "Врач назначил статины от холестерина",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-148",
+    "language": "ru",
+    "history": [],
+    "message": "Судно ходит на СПГ",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-149",
+    "language": "ru",
+    "history": [],
+    "message": "Скину тебе пдфку вечером",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-150",
+    "language": "ru",
+    "history": [],
+    "message": "У меня почта не работает",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-151",
+    "language": "ru",
+    "history": [],
+    "message": "Просто перезагрузи роутер",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-152",
+    "language": "ru",
+    "history": [],
+    "message": "Скачай приложение и войди",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-153",
+    "language": "ru",
+    "history": [],
+    "message": "Скину ссылку в телеге",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-154",
+    "language": "ru",
+    "history": [],
+    "message": "Вайфай сегодня тормозит",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-155",
+    "language": "ru",
+    "history": [],
+    "message": "Закинь в общую папку на Гугл Диске",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-156",
+    "language": "ru",
+    "history": [],
+    "message": "Телефону нужно обновление",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-157",
+    "language": "ru",
+    "history": [],
+    "message": "Выложил в инсту",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-158",
+    "language": "ru",
+    "history": [],
+    "message": "Сначала заряди ноут",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-159",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое блокчейн?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-160",
+    "language": "ru",
+    "history": [],
+    "message": "Что значит GDPR?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-161",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое индексный фонд?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-162",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое микросервис?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-163",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое тиннитус вообще?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-164",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое ИИС?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-165",
+    "language": "ru",
+    "history": [],
+    "message": "Что значит идемпотентный?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-166",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое су-вид?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-167",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое VPN?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-168",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое чёрная дыра?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-169",
+    "language": "ru",
+    "history": [],
+    "message": "что такое эскроу счёт",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-170",
+    "language": "ru",
+    "history": [],
+    "message": "Что такое коллективный иммунитет?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-171",
+    "language": "ru",
+    "history": [],
+    "message": "что такое хеш функция",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-172",
+    "language": "ru",
+    "history": [],
+    "message": "Объяснишь, что такое франшиза в страховке?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-173",
+    "language": "ru",
+    "history": [],
+    "message": "Что значит «амортизация»?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-174",
+    "language": "ru",
+    "history": [],
+    "message": "Стоит ли волноваться, если ТТГ 6?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-175",
+    "language": "ru",
+    "history": [],
+    "message": "Мне лучше ИИС или обычный брокерский счёт?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-176",
+    "language": "ru",
+    "history": [],
+    "message": "Docker на Raspberry Pi запустится?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-177",
+    "language": "ru",
+    "history": [],
+    "message": "Ибупрофен можно с антидепрессантами СИОЗС?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-178",
+    "language": "ru",
+    "history": [],
+    "message": "Тепловой насос потянет наш старый дом?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-179",
+    "language": "ru",
+    "history": [],
+    "message": "Для нового приложения брать GraphQL или REST?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-180",
+    "language": "ru",
+    "history": [],
+    "message": "Мелатонин можно пить каждый вечер?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-181",
+    "language": "ru",
+    "history": [],
+    "message": "Думаешь, ЦБ снизит ключевую ставку?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-182",
+    "language": "ru",
+    "history": [],
+    "message": "Может ли арендодатель удержать залог за обычный износ?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-183",
+    "language": "ru",
+    "history": [],
+    "message": "У меня узкое место в оперативке или в видеокарте?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-184",
+    "language": "ru",
+    "history": [],
+    "message": "Утечку памяти в парсере починили?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-185",
+    "language": "ru",
+    "history": [],
+    "message": "Анализ на ПСА вообще надёжный?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-186",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Утром пробежал 13 км"
+      },
+      {
+        "sender": "User B",
+        "message": "Ого, круто"
+      }
+    ],
+    "message": "Сколько по времени?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-187",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Переезжаем на Kubernetes"
+      }
+    ],
+    "message": "Зачем?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-188",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Мне сделали оффер в банке!"
+      },
+      {
+        "sender": "User B",
+        "message": "Поздравляю!!"
+      }
+    ],
+    "message": "А зарплата какая?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-189",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "У моей кузины волчанка"
+      },
+      {
+        "sender": "User B",
+        "message": "Ох"
+      }
+    ],
+    "message": "А что это вообще такое?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-190",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Поездка в Рим была шикарная"
+      }
+    ],
+    "message": "Когда вернулись?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-191",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Я купил машину"
+      },
+      {
+        "sender": "User A",
+        "message": "Какую?"
+      },
+      {
+        "sender": "User B",
+        "message": "Теслу третью"
+      }
+    ],
+    "message": "сколько отдал",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-192",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Пришлось отменить зал для свадьбы"
+      }
+    ],
+    "message": "почему",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-193",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Видел Эйфелеву башню?"
+      },
+      {
+        "sender": "User A",
+        "message": "Да, прямо из окна отеля"
+      }
+    ],
+    "message": "Когда её построили?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-194",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Учу Rust"
+      },
+      {
+        "sender": "User B",
+        "message": "Круто"
+      }
+    ],
+    "message": "сложно?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-195",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "У нас в команде скрам"
+      }
+    ],
+    "message": "А спринт это тогда что?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-196",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Думаю купить аэрогриль"
+      },
+      {
+        "sender": "User A",
+        "message": "У меня есть"
+      }
+    ],
+    "message": "стоит того?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-197",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Врач сказала, что это тахикардия"
+      },
+      {
+        "sender": "User B",
+        "message": "Это серьёзно?"
+      },
+      {
+        "sender": "User A",
+        "message": "Говорит, нет"
+      }
+    ],
+    "message": "а что это вообще?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-198",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Перевели очередь на Kafka"
+      },
+      {
+        "sender": "User B",
+        "message": "Помогло?"
+      },
+      {
+        "sender": "User A",
+        "message": "Да, события почти не теряются"
+      }
+    ],
+    "message": "А сколько заняла миграция?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-199",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Купил акции Nvidia"
+      },
+      {
+        "sender": "User B",
+        "message": "Когда?"
+      },
+      {
+        "sender": "User A",
+        "message": "В январе"
+      }
+    ],
+    "message": "В плюсе?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-200",
+    "language": "ru",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Встречаемся на обычном месте?"
+      }
+    ],
+    "message": "это где напомни",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-201",
+    "language": "ru",
+    "history": [],
+    "message": "Завтра деплой на прод, не трогай мастер",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-202",
+    "language": "ru",
+    "history": [],
+    "message": "Скинь мне ссылку на тот pull request",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-203",
+    "language": "ru",
+    "history": [],
+    "message": "У нас опять упал CI, кто-то сломал билд",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-204",
+    "language": "ru",
+    "history": [],
+    "message": "Можешь глянуть мой PR до обеда?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "ru-205",
+    "language": "ru",
+    "history": [],
+    "message": "Я в отпуске, по всем вопросам к тимлиду",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-001",
+    "language": "lv",
+    "history": [],
+    "message": "čau",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-002",
+    "language": "lv",
+    "history": [],
+    "message": "Labrīt!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-003",
+    "language": "lv",
+    "history": [],
+    "message": "haha jā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-004",
+    "language": "lv",
+    "history": [],
+    "message": "ok",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-005",
+    "language": "lv",
+    "history": [],
+    "message": "Liels paldies",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-006",
+    "language": "lv",
+    "history": [],
+    "message": "nav par ko",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-007",
+    "language": "lv",
+    "history": [],
+    "message": "Izklausās labi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-008",
+    "language": "lv",
+    "history": [],
+    "message": "nu jā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-009",
+    "language": "lv",
+    "history": [],
+    "message": "Ar labu nakti",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-010",
+    "language": "lv",
+    "history": [],
+    "message": "runāsim vēlāk",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-011",
+    "language": "lv",
+    "history": [],
+    "message": "labi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-012",
+    "language": "lv",
+    "history": [],
+    "message": "Apsveicu!!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-013",
+    "language": "lv",
+    "history": [],
+    "message": "oho",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-014",
+    "language": "lv",
+    "history": [],
+    "message": "jā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-015",
+    "language": "lv",
+    "history": [],
+    "message": "Jauku vakaru",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-016",
+    "language": "lv",
+    "history": [],
+    "message": "forši",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-017",
+    "language": "lv",
+    "history": [],
+    "message": "skaidrs",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-018",
+    "language": "lv",
+    "history": [],
+    "message": "Sargi sevi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-019",
+    "language": "lv",
+    "history": [],
+    "message": "Super",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-020",
+    "language": "lv",
+    "history": [],
+    "message": "uz veselību",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-021",
+    "language": "lv",
+    "history": [],
+    "message": "piekrītu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-022",
+    "language": "lv",
+    "history": [],
+    "message": "hahaha nu tu dod",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-023",
+    "language": "lv",
+    "history": [],
+    "message": "🙂",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-024",
+    "language": "lv",
+    "history": [],
+    "message": "sapratu, paldies",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-025",
+    "language": "lv",
+    "history": [],
+    "message": "sazināmies",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-026",
+    "language": "lv",
+    "history": [],
+    "message": "Esmu sastrēgumā, nokavēšu kādas desmit minūtes",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-027",
+    "language": "lv",
+    "history": [],
+    "message": "Tikko atgriezos no sporta zāles",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-028",
+    "language": "lv",
+    "history": [],
+    "message": "Sapulci pārcēla uz ceturtdienu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-029",
+    "language": "lv",
+    "history": [],
+    "message": "Nedēļas nogalē atbrauc mamma",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-030",
+    "language": "lv",
+    "history": [],
+    "message": "Beidzot izlasīju grāmatu, ko tu ieteici",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-031",
+    "language": "lv",
+    "history": [],
+    "message": "Te visu dienu līst",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-032",
+    "language": "lv",
+    "history": [],
+    "message": "Vakariņās pasūtījām picu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-033",
+    "language": "lv",
+    "history": [],
+    "message": "Bērni beidzot aizmiga",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-034",
+    "language": "lv",
+    "history": [],
+    "message": "Aizmirsu pie tevis lietussargu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-035",
+    "language": "lv",
+    "history": [],
+    "message": "Vilcienu atkal atcēla",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-036",
+    "language": "lv",
+    "history": [],
+    "message": "Šodien iešu gulēt agrāk",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-037",
+    "language": "lv",
+    "history": [],
+    "message": "Jaunā kafejnīca uz stūra ir ļoti laba",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-038",
+    "language": "lv",
+    "history": [],
+    "message": "Telefonam gandrīz izlādējies akumulators",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-039",
+    "language": "lv",
+    "history": [],
+    "message": "Es nokārtoju braukšanas eksāmenu!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-040",
+    "language": "lv",
+    "history": [],
+    "message": "Darbā šodien bija traki",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-041",
+    "language": "lv",
+    "history": [],
+    "message": "Paka atnāca no rīta",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-042",
+    "language": "lv",
+    "history": [],
+    "message": "Piezvanīšu pēc pusdienām",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-043",
+    "language": "lv",
+    "history": [],
+    "message": "Krāsojam virtuvi zilā krāsā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-044",
+    "language": "lv",
+    "history": [],
+    "message": "Kaķis atkal apgāza puķi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-045",
+    "language": "lv",
+    "history": [],
+    "message": "Lidmašīna nolaižas septiņos",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-046",
+    "language": "lv",
+    "history": [],
+    "message": "Šovakar gatavoju lazanju",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-047",
+    "language": "lv",
+    "history": [],
+    "message": "Piedod, biju sapulcē",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-048",
+    "language": "lv",
+    "history": [],
+    "message": "Koncerts bija lielisks",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-049",
+    "language": "lv",
+    "history": [],
+    "message": "Nopirku biļetes uz sestdienu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-050",
+    "language": "lv",
+    "history": [],
+    "message": "Datoru beidzot salaboja",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-051",
+    "language": "lv",
+    "history": [],
+    "message": "Veikals šodien strādā līdz astoņiem",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-052",
+    "language": "lv",
+    "history": [],
+    "message": "Esmu aptiekā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-053",
+    "language": "lv",
+    "history": [],
+    "message": "Tētis sūta sveicienus",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-054",
+    "language": "lv",
+    "history": [],
+    "message": "Rīt sāku jaunā darbā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-055",
+    "language": "lv",
+    "history": [],
+    "message": "Atkal izslēdza apkuri",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-056",
+    "language": "lv",
+    "history": [],
+    "message": "Mācos spēlēt ģitāru",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-057",
+    "language": "lv",
+    "history": [],
+    "message": "Beidzās piens",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-058",
+    "language": "lv",
+    "history": [],
+    "message": "Divdesmit otrais autobuss tur vairs nepietur",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-059",
+    "language": "lv",
+    "history": [],
+    "message": "Aizsūtīju tev bildes no ceļojuma",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-060",
+    "language": "lv",
+    "history": [],
+    "message": "Māsai vakar piedzima meitiņa",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-061",
+    "language": "lv",
+    "history": [],
+    "message": "Vai tu nāksi piektdien uz ballīti?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-062",
+    "language": "lv",
+    "history": [],
+    "message": "Cikos sākas filma?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-063",
+    "language": "lv",
+    "history": [],
+    "message": "Vai nopirksi maizi pa ceļam mājās?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-064",
+    "language": "lv",
+    "history": [],
+    "message": "Kā gāja eksāmenā?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-065",
+    "language": "lv",
+    "history": [],
+    "message": "Kur tu noliki mašīnu?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-066",
+    "language": "lv",
+    "history": [],
+    "message": "Vai tu pabaroji suni?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-067",
+    "language": "lv",
+    "history": [],
+    "message": "Kāda ir Kanādas galvaspilsēta?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-068",
+    "language": "lv",
+    "history": [],
+    "message": "Cik ilgi vārīt olu, lai dzeltenums paliek šķidrs?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-069",
+    "language": "lv",
+    "history": [],
+    "message": "Kas vakar uzvarēja spēlē?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-070",
+    "language": "lv",
+    "history": [],
+    "message": "Vai tev ir lādētājs?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-071",
+    "language": "lv",
+    "history": [],
+    "message": "Kad tev ir zobārsts?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-072",
+    "language": "lv",
+    "history": [],
+    "message": "Ar kuru vilcienu braukt uz lidostu?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-073",
+    "language": "lv",
+    "history": [],
+    "message": "Cik augsts ir Everests?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-074",
+    "language": "lv",
+    "history": [],
+    "message": "Vai varu aizņemties tavu urbjmašīnu uz nedēļas nogali?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-075",
+    "language": "lv",
+    "history": [],
+    "message": "Ko uzdāvināsim Annai dzimšanas dienā?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-076",
+    "language": "lv",
+    "history": [],
+    "message": "Vai baseins svētdienās strādā?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-077",
+    "language": "lv",
+    "history": [],
+    "message": "Cik cilvēku nāks?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-078",
+    "language": "lv",
+    "history": [],
+    "message": "Vai neesi redzējis manas atslēgas?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-079",
+    "language": "lv",
+    "history": [],
+    "message": "Kāpēc debesis ir zilas?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-080",
+    "language": "lv",
+    "history": [],
+    "message": "Kāda ir wifi parole?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-081",
+    "language": "lv",
+    "history": [],
+    "message": "Kā tikt līdz tev no stacijas?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-082",
+    "language": "lv",
+    "history": [],
+    "message": "Vai tev filma patika?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-083",
+    "language": "lv",
+    "history": [],
+    "message": "Cik maksāja viesnīca?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-084",
+    "language": "lv",
+    "history": [],
+    "message": "Vai man kaut ko paņemt līdzi?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-085",
+    "language": "lv",
+    "history": [],
+    "message": "Vai rīt līs?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-086",
+    "language": "lv",
+    "history": [],
+    "message": "Kur ēdīsim?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-087",
+    "language": "lv",
+    "history": [],
+    "message": "Cik tavam brālim tagad ir gadu?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-088",
+    "language": "lv",
+    "history": [],
+    "message": "Cikos atveras veikals?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-089",
+    "language": "lv",
+    "history": [],
+    "message": "Kurā gadā krita Berlīnes mūris?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-090",
+    "language": "lv",
+    "history": [],
+    "message": "Vai pingvīniem ir ceļgali?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-091",
+    "language": "lv",
+    "history": [],
+    "message": "Atsūtīsi adresi?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-092",
+    "language": "lv",
+    "history": [],
+    "message": "Kurš šovakar brauc?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-093",
+    "language": "lv",
+    "history": [],
+    "message": "Kā japāniski ir \"paldies\"?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-094",
+    "language": "lv",
+    "history": [],
+    "message": "Teniss vēl spēkā?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-095",
+    "language": "lv",
+    "history": [],
+    "message": "Cik tālu ir līdz pludmalei?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-096",
+    "language": "lv",
+    "history": [],
+    "message": "Interesanti, vai maiznīca pirmdienās strādā",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-097",
+    "language": "lv",
+    "history": [],
+    "message": "Uzraksti, kad būsi mājās",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-098",
+    "language": "lv",
+    "history": [],
+    "message": "Nezinu, cikos atiet autobuss",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-099",
+    "language": "lv",
+    "history": [],
+    "message": "Pastāsti, kā gāja darba intervijā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-100",
+    "language": "lv",
+    "history": [],
+    "message": "ejam vēlāk uz kafiju",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-101",
+    "language": "lv",
+    "history": [],
+    "message": "tu rīt brīvs",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-102",
+    "language": "lv",
+    "history": [],
+    "message": "Nav ne jausmas, kā izmazgāt vīnu no paklāja",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-103",
+    "language": "lv",
+    "history": [],
+    "message": "Gribu zināt, ko tu domā par šo plānu",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-104",
+    "language": "lv",
+    "history": [],
+    "message": "tu nāc vai nē",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-105",
+    "language": "lv",
+    "history": [],
+    "message": "Neatceros, cik olu vajag pankūkām",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-106",
+    "language": "lv",
+    "history": [],
+    "message": "Domāju, ņemt šo darbu vai nē, ko tu darītu",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-107",
+    "language": "lv",
+    "history": [],
+    "message": "atsūti adresi lūdzu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-108",
+    "language": "lv",
+    "history": [],
+    "message": "Dod ziņu, ja tevi vajag aizvest",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-109",
+    "language": "lv",
+    "history": [],
+    "message": "Interesanti, cik ilgi jābrauc ar mašīnu",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-110",
+    "language": "lv",
+    "history": [],
+    "message": "Līdz vakaram jāzina, vai tu esi ar mums",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-111",
+    "language": "lv",
+    "history": [],
+    "message": "Nu kurš tā dara?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-112",
+    "language": "lv",
+    "history": [],
+    "message": "Tu redzi, kas par laiku?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-113",
+    "language": "lv",
+    "history": [],
+    "message": "Kāpēc tas vienmēr notiek ar mani?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-114",
+    "language": "lv",
+    "history": [],
+    "message": "Nu vai nav smieklīgi?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-115",
+    "language": "lv",
+    "history": [],
+    "message": "Kas gan varētu noiet greizi",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-116",
+    "language": "lv",
+    "history": [],
+    "message": "Kam tas vispār vajadzīgs?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-117",
+    "language": "lv",
+    "history": [],
+    "message": "Nu cik grūti tas var būt?",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-118",
+    "language": "lv",
+    "history": [],
+    "message": "Tu jokojies?!",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-119",
+    "language": "lv",
+    "history": [],
+    "message": "Ārsts teica, ka man ir zems feritīns",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-120",
+    "language": "lv",
+    "history": [],
+    "message": "Nākamajā ceturksnī pārceļam backend uz Kubernetes",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-121",
+    "language": "lv",
+    "history": [],
+    "message": "Mūsu lietotne beidzot izgāja SOC 2 auditu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-122",
+    "language": "lv",
+    "history": [],
+    "message": "Jurists kaut ko minēja par force majeure klauzulu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-123",
+    "language": "lv",
+    "history": [],
+    "message": "Vecmāmiņai ir makulas deģenerācija",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-124",
+    "language": "lv",
+    "history": [],
+    "message": "Lasu par kvantu sapīšanos",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-125",
+    "language": "lv",
+    "history": [],
+    "message": "Maksājumu servisā atrada sacensību stāvokli",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-126",
+    "language": "lv",
+    "history": [],
+    "message": "Banka piedāvāja hipotēku ar mainīgo likmi, piesaistītu EURIBOR",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-127",
+    "language": "lv",
+    "history": [],
+    "message": "Mēs sadalām datubāzi ar šardingu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-128",
+    "language": "lv",
+    "history": [],
+    "message": "Ceļa MRI parādīja meniska plīsumu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-129",
+    "language": "lv",
+    "history": [],
+    "message": "Uzņēmums veica akciju apvienošanu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-130",
+    "language": "lv",
+    "history": [],
+    "message": "Stādiem ir hloroze, lapas dzeltē",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-131",
+    "language": "lv",
+    "history": [],
+    "message": "Mācos Beijesa secināšanu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-132",
+    "language": "lv",
+    "history": [],
+    "message": "Mūsu API izmanto OAuth 2.0 ar PKCE",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-133",
+    "language": "lv",
+    "history": [],
+    "message": "Viņai ir celiakija, tāpēc bez glutēna",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-134",
+    "language": "lv",
+    "history": [],
+    "message": "Jaunuzņēmums piesaista investīcijas ar konvertējamo aizdevumu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-135",
+    "language": "lv",
+    "history": [],
+    "message": "Mašīnai vajag jaunu katalizatoru",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-136",
+    "language": "lv",
+    "history": [],
+    "message": "Sunim atklāja gūžas displāziju",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-137",
+    "language": "lv",
+    "history": [],
+    "message": "Pasūtījumiem pārgājām uz event sourcing",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-138",
+    "language": "lv",
+    "history": [],
+    "message": "Tiesa piemēroja pagaidu aizsardzības līdzekli",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-139",
+    "language": "lv",
+    "history": [],
+    "message": "Mīklai vajag ilgāku autolīzi",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-140",
+    "language": "lv",
+    "history": [],
+    "message": "Mūsu ETF seko MSCI World indeksam",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-141",
+    "language": "lv",
+    "history": [],
+    "message": "Mājā ir azbesta siltumizolācija",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-142",
+    "language": "lv",
+    "history": [],
+    "message": "Asins analīzēs man bija vazovagāla reakcija",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-143",
+    "language": "lv",
+    "history": [],
+    "message": "Modelis pārmācās uz treniņa datiem",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-144",
+    "language": "lv",
+    "history": [],
+    "message": "Līgumā ir konkurences ierobežojuma klauzula uz diviem gadiem",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-145",
+    "language": "lv",
+    "history": [],
+    "message": "Tomātiem ir galotņu puve",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-146",
+    "language": "lv",
+    "history": [],
+    "message": "Vietnei priekšā uzlikām CDN",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-147",
+    "language": "lv",
+    "history": [],
+    "message": "Ārsts izrakstīja statīnus pret holesterīnu",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-148",
+    "language": "lv",
+    "history": [],
+    "message": "Kuģis darbojas ar LNG",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-149",
+    "language": "lv",
+    "history": [],
+    "message": "Vakarā aizsūtīšu tev PDF",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-150",
+    "language": "lv",
+    "history": [],
+    "message": "Man nestrādā e-pasts",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-151",
+    "language": "lv",
+    "history": [],
+    "message": "Vienkārši pārstartē rūteri",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-152",
+    "language": "lv",
+    "history": [],
+    "message": "Lejupielādē lietotni un ielogojies",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-153",
+    "language": "lv",
+    "history": [],
+    "message": "Aizsūtīšu saiti",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-154",
+    "language": "lv",
+    "history": [],
+    "message": "Wifi šodien lēns",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-155",
+    "language": "lv",
+    "history": [],
+    "message": "Ieliec kopīgajā Google Drive mapē",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-156",
+    "language": "lv",
+    "history": [],
+    "message": "Telefonam vajag atjauninājumu",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-157",
+    "language": "lv",
+    "history": [],
+    "message": "Ieliku Instagramā",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-158",
+    "language": "lv",
+    "history": [],
+    "message": "Vispirms uzlādē datoru",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-159",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir blokķēde?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-160",
+    "language": "lv",
+    "history": [],
+    "message": "Ko nozīmē GDPR?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-161",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir indeksu fonds?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-162",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir mikroserviss?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-163",
+    "language": "lv",
+    "history": [],
+    "message": "Kas īsti ir tinnīts?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-164",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir 3. pensiju līmenis?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-165",
+    "language": "lv",
+    "history": [],
+    "message": "Ko nozīmē idempotents?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-166",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir sous vide?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-167",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir VPN?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-168",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir melnais caurums?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-169",
+    "language": "lv",
+    "history": [],
+    "message": "kas ir eskrova konts",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-170",
+    "language": "lv",
+    "history": [],
+    "message": "Kas ir kolektīvā imunitāte?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-171",
+    "language": "lv",
+    "history": [],
+    "message": "kas ir jaucējfunkcija",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-172",
+    "language": "lv",
+    "history": [],
+    "message": "Vari paskaidrot, kas ir pašrisks apdrošināšanā?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-173",
+    "language": "lv",
+    "history": [],
+    "message": "Ko nozīmē \"amortizācija\"?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-174",
+    "language": "lv",
+    "history": [],
+    "message": "Vai jāuztraucas, ja TSH ir 6?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-175",
+    "language": "lv",
+    "history": [],
+    "message": "Man labāk 3. pensiju līmenis vai parasts investīciju konts?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-176",
+    "language": "lv",
+    "history": [],
+    "message": "Vai Docker strādās uz Raspberry Pi?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-177",
+    "language": "lv",
+    "history": [],
+    "message": "Vai ibuprofēnu drīkst lietot kopā ar SSAI antidepresantiem?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-178",
+    "language": "lv",
+    "history": [],
+    "message": "Vai siltumsūknis pavilks mūsu veco māju?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-179",
+    "language": "lv",
+    "history": [],
+    "message": "Jaunajai lietotnei ņemt GraphQL vai REST?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-180",
+    "language": "lv",
+    "history": [],
+    "message": "Vai melatonīnu drīkst dzert katru vakaru?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-181",
+    "language": "lv",
+    "history": [],
+    "message": "Kā domā, ECB samazinās likmes?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-182",
+    "language": "lv",
+    "history": [],
+    "message": "Vai izīrētājs var paturēt drošības naudu par parastu nolietojumu?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-183",
+    "language": "lv",
+    "history": [],
+    "message": "Man vājā vieta ir RAM vai videokarte?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-184",
+    "language": "lv",
+    "history": [],
+    "message": "Vai atmiņas noplūdi parserī salaboja?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-185",
+    "language": "lv",
+    "history": [],
+    "message": "Vai PSA analīze vispār ir uzticama?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-186",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "No rīta noskrēju 13 km"
+      },
+      {
+        "sender": "User B",
+        "message": "Oho, forši"
+      }
+    ],
+    "message": "Cik ilgā laikā?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-187",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Pārejam uz Kubernetes"
+      }
+    ],
+    "message": "Kāpēc?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-188",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Man bankā piedāvāja darbu!"
+      },
+      {
+        "sender": "User B",
+        "message": "Apsveicu!!"
+      }
+    ],
+    "message": "Kāda alga?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-189",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Manai brālēnai ir vilkēde"
+      },
+      {
+        "sender": "User B",
+        "message": "Ak"
+      }
+    ],
+    "message": "Ko tas vispār nozīmē?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-190",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Ceļojums uz Romu bija lielisks"
+      }
+    ],
+    "message": "Kad atgriezāties?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-191",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Nopirku mašīnu"
+      },
+      {
+        "sender": "User A",
+        "message": "Kādu?"
+      },
+      {
+        "sender": "User B",
+        "message": "Teslu Model 3"
+      }
+    ],
+    "message": "cik samaksāji",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-192",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Nācās atcelt kāzu zāli"
+      }
+    ],
+    "message": "kāpēc",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-193",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Redzēji Eifeļa torni?"
+      },
+      {
+        "sender": "User A",
+        "message": "Jā, tieši no viesnīcas loga"
+      }
+    ],
+    "message": "Kad to uzcēla?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-194",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Mācos Rust"
+      },
+      {
+        "sender": "User B",
+        "message": "Forši"
+      }
+    ],
+    "message": "grūti?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-195",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Mūsu komandā ir Scrum"
+      }
+    ],
+    "message": "Un kas tad ir sprints?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-196",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User B",
+        "message": "Domāju pirkt karstā gaisa cepeškrāsni"
+      },
+      {
+        "sender": "User A",
+        "message": "Man tāda ir"
+      }
+    ],
+    "message": "vai ir vērts?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-197",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Ārste teica, ka tā ir tahikardija"
+      },
+      {
+        "sender": "User B",
+        "message": "Tas ir nopietni?"
+      },
+      {
+        "sender": "User A",
+        "message": "Saka, ka nē"
+      }
+    ],
+    "message": "bet kas tas vispār ir?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-198",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Pārcēlām rindu uz Kafka"
+      },
+      {
+        "sender": "User B",
+        "message": "Palīdzēja?"
+      },
+      {
+        "sender": "User A",
+        "message": "Jā, notikumi gandrīz nepazūd"
+      }
+    ],
+    "message": "Un cik ilgi aizņēma migrācija?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-199",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Nopirku Nvidia akcijas"
+      },
+      {
+        "sender": "User B",
+        "message": "Kad?"
+      },
+      {
+        "sender": "User A",
+        "message": "Janvārī"
+      }
+    ],
+    "message": "Tās ir plusos?",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-200",
+    "language": "lv",
+    "history": [
+      {
+        "sender": "User A",
+        "message": "Tiekamies parastajā vietā?"
+      }
+    ],
+    "message": "kur tā bija, atgādini",
+    "has_question": true,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-201",
+    "language": "lv",
+    "history": [],
+    "message": "Rīt deploy uz prod, neaiztiec master",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-202",
+    "language": "lv",
+    "history": [],
+    "message": "Atsūti man saiti uz to pull request",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-203",
+    "language": "lv",
+    "history": [],
+    "message": "Mums atkal nokrita CI, kāds salauza build",
+    "has_question": false,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-204",
+    "language": "lv",
+    "history": [],
+    "message": "Vari apskatīt manu PR līdz pusdienām?",
+    "has_question": true,
+    "has_complex_content": true,
+    "labeled_by": "Claude (LLM)"
+  },
+  {
+    "id": "lv-205",
+    "language": "lv",
+    "history": [],
+    "message": "Esmu atvaļinājumā, visos jautājumos pie komandas vadītāja",
+    "has_question": false,
+    "has_complex_content": false,
+    "labeled_by": "Claude (LLM)"
+  }
+]

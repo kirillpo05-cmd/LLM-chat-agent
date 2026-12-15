@@ -1,0 +1,206 @@
+# Melnraksts, latviešu valoda. Formāts kā en.txt.
+st|čau
+st|Labrīt!
+st|haha jā
+st|ok
+st|Liels paldies
+st|nav par ko
+st|Izklausās labi
+st|nu jā
+st|Ar labu nakti
+st|runāsim vēlāk
+st|labi
+st|Apsveicu!!
+st|oho
+st|jā
+st|Jauku vakaru
+st|forši
+st|skaidrs
+st|Sargi sevi
+st|Super
+st|uz veselību
+st|piekrītu
+st|hahaha nu tu dod
+st|🙂
+st|sapratu, paldies
+st|sazināmies
+pl|Esmu sastrēgumā, nokavēšu kādas desmit minūtes
+pl|Tikko atgriezos no sporta zāles
+pl|Sapulci pārcēla uz ceturtdienu
+pl|Nedēļas nogalē atbrauc mamma
+pl|Beidzot izlasīju grāmatu, ko tu ieteici
+pl|Te visu dienu līst
+pl|Vakariņās pasūtījām picu
+pl|Bērni beidzot aizmiga
+pl|Aizmirsu pie tevis lietussargu
+pl|Vilcienu atkal atcēla
+pl|Šodien iešu gulēt agrāk
+pl|Jaunā kafejnīca uz stūra ir ļoti laba
+pl|Telefonam gandrīz izlādējies akumulators
+pl|Es nokārtoju braukšanas eksāmenu!
+pl|Darbā šodien bija traki
+pl|Paka atnāca no rīta
+pl|Piezvanīšu pēc pusdienām
+pl|Krāsojam virtuvi zilā krāsā
+pl|Kaķis atkal apgāza puķi
+pl|Lidmašīna nolaižas septiņos
+pl|Šovakar gatavoju lazanju
+pl|Piedod, biju sapulcē
+pl|Koncerts bija lielisks
+pl|Nopirku biļetes uz sestdienu
+pl|Datoru beidzot salaboja
+pl|Veikals šodien strādā līdz astoņiem
+pl|Esmu aptiekā
+pl|Tētis sūta sveicienus
+pl|Rīt sāku jaunā darbā
+pl|Atkal izslēdza apkuri
+pl|Mācos spēlēt ģitāru
+pl|Beidzās piens
+pl|Divdesmit otrais autobuss tur vairs nepietur
+pl|Aizsūtīju tev bildes no ceļojuma
+pl|Māsai vakar piedzima meitiņa
+q|Vai tu nāksi piektdien uz ballīti?
+q|Cikos sākas filma?
+q|Vai nopirksi maizi pa ceļam mājās?
+q|Kā gāja eksāmenā?
+q|Kur tu noliki mašīnu?
+q|Vai tu pabaroji suni?
+q|Kāda ir Kanādas galvaspilsēta?
+q|Cik ilgi vārīt olu, lai dzeltenums paliek šķidrs?
+q|Kas vakar uzvarēja spēlē?
+q|Vai tev ir lādētājs?
+q|Kad tev ir zobārsts?
+q|Ar kuru vilcienu braukt uz lidostu?
+q|Cik augsts ir Everests?
+q|Vai varu aizņemties tavu urbjmašīnu uz nedēļas nogali?
+q|Ko uzdāvināsim Annai dzimšanas dienā?
+q|Vai baseins svētdienās strādā?
+q|Cik cilvēku nāks?
+q|Vai neesi redzējis manas atslēgas?
+q|Kāpēc debesis ir zilas?
+q|Kāda ir wifi parole?
+q|Kā tikt līdz tev no stacijas?
+q|Vai tev filma patika?
+q|Cik maksāja viesnīca?
+q|Vai man kaut ko paņemt līdzi?
+q|Vai rīt līs?
+q|Kur ēdīsim?
+q|Cik tavam brālim tagad ir gadu?
+q|Cikos atveras veikals?
+q|Kurā gadā krita Berlīnes mūris?
+q|Vai pingvīniem ir ceļgali?
+q|Atsūtīsi adresi?
+q|Kurš šovakar brauc?
+q|Kā japāniski ir "paldies"?
+q|Teniss vēl spēkā?
+q|Cik tālu ir līdz pludmalei?
+qi|Interesanti, vai maiznīca pirmdienās strādā
+qi|Uzraksti, kad būsi mājās
+qi|Nezinu, cikos atiet autobuss
+qi|Pastāsti, kā gāja darba intervijā
+qi|ejam vēlāk uz kafiju
+qi|tu rīt brīvs
+qi|Nav ne jausmas, kā izmazgāt vīnu no paklāja
+qi|Gribu zināt, ko tu domā par šo plānu
+qi|tu nāc vai nē
+qi|Neatceros, cik olu vajag pankūkām
+qi|Domāju, ņemt šo darbu vai nē, ko tu darītu
+qi|atsūti adresi lūdzu
+qi|Dod ziņu, ja tevi vajag aizvest
+qi|Interesanti, cik ilgi jābrauc ar mašīnu
+qi|Līdz vakaram jāzina, vai tu esi ar mums
+rq|Nu kurš tā dara?
+rq|Tu redzi, kas par laiku?
+rq|Kāpēc tas vienmēr notiek ar mani?
+rq|Nu vai nav smieklīgi?
+rq|Kas gan varētu noiet greizi
+rq|Kam tas vispār vajadzīgs?
+rq|Nu cik grūti tas var būt?
+rq|Tu jokojies?!
+t|Ārsts teica, ka man ir zems feritīns
+t|Nākamajā ceturksnī pārceļam backend uz Kubernetes
+t|Mūsu lietotne beidzot izgāja SOC 2 auditu
+t|Jurists kaut ko minēja par force majeure klauzulu
+t|Vecmāmiņai ir makulas deģenerācija
+t|Lasu par kvantu sapīšanos
+t|Maksājumu servisā atrada sacensību stāvokli
+t|Banka piedāvāja hipotēku ar mainīgo likmi, piesaistītu EURIBOR
+t|Mēs sadalām datubāzi ar šardingu
+t|Ceļa MRI parādīja meniska plīsumu
+t|Uzņēmums veica akciju apvienošanu
+t|Stādiem ir hloroze, lapas dzeltē
+t|Mācos Beijesa secināšanu
+t|Mūsu API izmanto OAuth 2.0 ar PKCE
+t|Viņai ir celiakija, tāpēc bez glutēna
+t|Jaunuzņēmums piesaista investīcijas ar konvertējamo aizdevumu
+t|Mašīnai vajag jaunu katalizatoru
+t|Sunim atklāja gūžas displāziju
+t|Pasūtījumiem pārgājām uz event sourcing
+t|Tiesa piemēroja pagaidu aizsardzības līdzekli
+t|Mīklai vajag ilgāku autolīzi
+t|Mūsu ETF seko MSCI World indeksam
+t|Mājā ir azbesta siltumizolācija
+t|Asins analīzēs man bija vazovagāla reakcija
+t|Modelis pārmācās uz treniņa datiem
+t|Līgumā ir konkurences ierobežojuma klauzula uz diviem gadiem
+t|Tomātiem ir galotņu puve
+t|Vietnei priekšā uzlikām CDN
+t|Ārsts izrakstīja statīnus pret holesterīnu
+t|Kuģis darbojas ar LNG
+ct|Vakarā aizsūtīšu tev PDF
+ct|Man nestrādā e-pasts
+ct|Vienkārši pārstartē rūteri
+ct|Lejupielādē lietotni un ielogojies
+ct|Aizsūtīšu saiti
+ct|Wifi šodien lēns
+ct|Ieliec kopīgajā Google Drive mapē
+ct|Telefonam vajag atjauninājumu
+ct|Ieliku Instagramā
+ct|Vispirms uzlādē datoru
+d|Kas ir blokķēde?
+d|Ko nozīmē GDPR?
+d|Kas ir indeksu fonds?
+d|Kas ir mikroserviss?
+d|Kas īsti ir tinnīts?
+d|Kas ir 3. pensiju līmenis?
+d|Ko nozīmē idempotents?
+d|Kas ir sous vide?
+d|Kas ir VPN?
+d|Kas ir melnais caurums?
+d|kas ir eskrova konts
+d|Kas ir kolektīvā imunitāte?
+d|kas ir jaucējfunkcija
+d|Vari paskaidrot, kas ir pašrisks apdrošināšanā?
+d|Ko nozīmē "amortizācija"?
+qt|Vai jāuztraucas, ja TSH ir 6?
+qt|Man labāk 3. pensiju līmenis vai parasts investīciju konts?
+qt|Vai Docker strādās uz Raspberry Pi?
+qt|Vai ibuprofēnu drīkst lietot kopā ar SSAI antidepresantiem?
+qt|Vai siltumsūknis pavilks mūsu veco māju?
+qt|Jaunajai lietotnei ņemt GraphQL vai REST?
+qt|Vai melatonīnu drīkst dzert katru vakaru?
+qt|Kā domā, ECB samazinās likmes?
+qt|Vai izīrētājs var paturēt drošības naudu par parastu nolietojumu?
+qt|Man vājā vieta ir RAM vai videokarte?
+qt|Vai atmiņas noplūdi parserī salaboja?
+qt|Vai PSA analīze vispār ir uzticama?
+fu|A: No rīta noskrēju 13 km|B: Oho, forši|Cik ilgā laikā?
+fu|A: Pārejam uz Kubernetes|Kāpēc?
+fu|A: Man bankā piedāvāja darbu!|B: Apsveicu!!|Kāda alga?
+fu|A: Manai brālēnai ir vilkēde|B: Ak|Ko tas vispār nozīmē?
+fu|A: Ceļojums uz Romu bija lielisks|Kad atgriezāties?
+fu|B: Nopirku mašīnu|A: Kādu?|B: Teslu Model 3|cik samaksāji
+fu|A: Nācās atcelt kāzu zāli|kāpēc
+fu|B: Redzēji Eifeļa torni?|A: Jā, tieši no viesnīcas loga|Kad to uzcēla?
+fu|A: Mācos Rust|B: Forši|grūti?
+fu|A: Mūsu komandā ir Scrum|Un kas tad ir sprints?
+fu|B: Domāju pirkt karstā gaisa cepeškrāsni|A: Man tāda ir|vai ir vērts?
+fu|A: Ārste teica, ka tā ir tahikardija|B: Tas ir nopietni?|A: Saka, ka nē|bet kas tas vispār ir?
+fu|A: Pārcēlām rindu uz Kafka|B: Palīdzēja?|A: Jā, notikumi gandrīz nepazūd|Un cik ilgi aizņēma migrācija?
+fu|A: Nopirku Nvidia akcijas|B: Kad?|A: Janvārī|Tās ir plusos?
+fu|A: Tiekamies parastajā vietā?|kur tā bija, atgādini
+mx|Rīt deploy uz prod, neaiztiec master
+mx|Atsūti man saiti uz to pull request
+mx|Mums atkal nokrita CI, kāds salauza build
+mx|Vari apskatīt manu PR līdz pusdienām?
+mx|Esmu atvaļinājumā, visos jautājumos pie komandas vadītāja

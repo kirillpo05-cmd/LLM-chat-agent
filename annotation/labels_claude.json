@@ -1,0 +1,3668 @@
+{
+  "annotator": "Claude (LLM)",
+  "saved_at": "2026-12-15T12:39:32+00:00",
+  "total_messages": 610,
+  "method": "Labeled by Claude following annotation/GUIDELINES.md; not checked by a human.",
+  "labels": {
+    "en-001": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-002": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-003": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-004": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-005": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-006": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-007": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-008": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-009": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-010": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-011": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-012": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-013": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-014": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-015": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-016": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-017": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-018": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-019": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-020": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-021": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-022": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-023": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-024": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-025": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-026": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-027": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-028": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-029": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-030": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-031": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-032": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-033": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-034": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-035": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-036": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-037": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-038": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-039": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-040": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-041": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-042": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-043": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-044": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-045": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-046": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-047": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-048": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-049": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-050": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-051": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-052": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-053": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-054": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-055": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-056": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-057": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-058": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-059": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-060": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-061": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-062": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-063": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-064": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-065": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-066": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-067": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-068": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-069": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-070": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-071": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-072": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-073": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-074": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-075": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-076": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-077": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-078": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-079": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-080": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-081": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-082": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-083": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-084": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-085": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-086": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-087": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-088": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-089": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-090": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-091": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-092": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-093": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-094": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-095": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-096": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-097": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "en-098": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "en-099": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "en-100": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-101": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-102": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-103": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-104": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-105": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "en-106": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-107": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "en-108": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "en-109": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-110": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-111": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-112": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "en-113": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-114": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-115": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-116": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-117": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-118": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "en-119": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-120": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-121": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-122": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-123": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-124": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-125": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-126": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-127": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-128": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-129": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-130": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-131": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-132": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-133": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-134": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-135": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-136": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-137": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-138": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-139": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-140": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-141": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-142": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-143": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-144": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-145": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-146": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-147": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-148": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-149": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-150": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-151": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-152": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-153": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-154": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-155": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-156": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-157": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-158": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-159": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-160": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-161": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-162": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-163": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-164": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-165": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-166": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-167": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "en-168": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "en-169": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-170": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-171": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-172": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-173": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-174": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-175": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-176": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-177": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-178": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "en-179": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-180": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-181": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "well-known institution, everyday finance words"
+    },
+    "en-182": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": "everyday words"
+    },
+    "en-183": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "en-184": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-185": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "en-186": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-187": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-188": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-189": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-190": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-191": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-192": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-193": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-194": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-195": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": "sprint as a Scrum term"
+    },
+    "en-196": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-197": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-198": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-199": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "en-200": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-001": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-002": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-003": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-004": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-005": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-006": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-007": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-008": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-009": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-010": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-011": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-012": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-013": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-014": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-015": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-016": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-017": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-018": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-019": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-020": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-021": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-022": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-023": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-024": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-025": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-026": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-027": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-028": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-029": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-030": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-031": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-032": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-033": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-034": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-035": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-036": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-037": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-038": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-039": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-040": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-041": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-042": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-043": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-044": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-045": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-046": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-047": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-048": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-049": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-050": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-051": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-052": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-053": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-054": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-055": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-056": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-057": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-058": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-059": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-060": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-061": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-062": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-063": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-064": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-065": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-066": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-067": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-068": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-069": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-070": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-071": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-072": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-073": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-074": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-075": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-076": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-077": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-078": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-079": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-080": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-081": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-082": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-083": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-084": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-085": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-086": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-087": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-088": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-089": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-090": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-091": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-092": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-093": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-094": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-095": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-096": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-097": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "ru-098": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "ru-099": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "ru-100": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "invitation that expects an answer"
+    },
+    "ru-101": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-102": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "ru-103": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-104": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-105": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "ru-106": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-107": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "ru-108": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "ru-109": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-110": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-111": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-112": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "ru-113": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-114": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-115": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-116": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-117": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-118": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "ru-119": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-120": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-121": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-122": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-123": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-124": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-125": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-126": {
+      "question": false,
+      "complex": true,
+      "unsure": true,
+      "note": "finance terms many adults know"
+    },
+    "ru-127": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-128": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-129": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-130": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-131": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-132": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-133": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-134": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-135": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-136": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-137": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-138": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-139": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-140": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-141": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-142": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-143": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-144": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-145": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-146": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-147": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-148": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-149": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-150": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-151": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-152": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-153": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-154": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-155": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-156": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-157": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-158": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-159": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-160": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-161": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-162": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-163": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-164": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "ru-165": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-166": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-167": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "ru-168": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "ru-169": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-170": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-171": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-172": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-173": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-174": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-175": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-176": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-177": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-178": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "ru-179": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-180": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-181": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "well-known institution, everyday finance words"
+    },
+    "ru-182": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": "everyday words"
+    },
+    "ru-183": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "ru-184": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-185": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-186": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-187": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-188": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-189": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-190": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-191": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-192": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-193": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-194": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-195": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": "sprint as a Scrum term"
+    },
+    "ru-196": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-197": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-198": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-199": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-200": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-201": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-202": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-203": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-204": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "ru-205": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "'тимлид' is common office slang"
+    },
+    "lv-001": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-002": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-003": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-004": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-005": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-006": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-007": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-008": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-009": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-010": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-011": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-012": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-013": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-014": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-015": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-016": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-017": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-018": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-019": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-020": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-021": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-022": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-023": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-024": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-025": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-026": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-027": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-028": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-029": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-030": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-031": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-032": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-033": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-034": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-035": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-036": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-037": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-038": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-039": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-040": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-041": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-042": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-043": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-044": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-045": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-046": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-047": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-048": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-049": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-050": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-051": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-052": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-053": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-054": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-055": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-056": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-057": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-058": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-059": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-060": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-061": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-062": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-063": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-064": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-065": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-066": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-067": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-068": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-069": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-070": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-071": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-072": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-073": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-074": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-075": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-076": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-077": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-078": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-079": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-080": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-081": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-082": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-083": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-084": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-085": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-086": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-087": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-088": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-089": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-090": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-091": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-092": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-093": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-094": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-095": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-096": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-097": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "lv-098": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "lv-099": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "lv-100": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "invitation that expects an answer"
+    },
+    "lv-101": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-102": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "lv-103": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-104": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-105": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "indirect question, could be read as a statement"
+    },
+    "lv-106": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-107": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "lv-108": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": "instruction, not a question"
+    },
+    "lv-109": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-110": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-111": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-112": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "lv-113": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-114": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-115": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-116": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-117": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-118": {
+      "question": false,
+      "complex": false,
+      "unsure": true,
+      "note": "rhetorical, but could expect a reply"
+    },
+    "lv-119": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-120": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-121": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-122": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-123": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-124": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-125": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-126": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-127": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-128": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-129": {
+      "question": false,
+      "complex": true,
+      "unsure": true,
+      "note": "finance terms many adults know"
+    },
+    "lv-130": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-131": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-132": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-133": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-134": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-135": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-136": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-137": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-138": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-139": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-140": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-141": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-142": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-143": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-144": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-145": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-146": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-147": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-148": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-149": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-150": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-151": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-152": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-153": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-154": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-155": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-156": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-157": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-158": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-159": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-160": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-161": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-162": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-163": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-164": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "lv-165": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-166": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-167": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "lv-168": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "term is fairly well known"
+    },
+    "lv-169": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-170": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-171": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-172": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-173": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-174": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-175": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-176": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-177": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-178": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "lv-179": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-180": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-181": {
+      "question": true,
+      "complex": false,
+      "unsure": true,
+      "note": "well-known institution, everyday finance words"
+    },
+    "lv-182": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": "everyday words"
+    },
+    "lv-183": {
+      "question": true,
+      "complex": true,
+      "unsure": true,
+      "note": "technical but fairly common"
+    },
+    "lv-184": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-185": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-186": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-187": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-188": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-189": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-190": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-191": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-192": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-193": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-194": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-195": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": "sprint as a Scrum term"
+    },
+    "lv-196": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-197": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-198": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-199": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-200": {
+      "question": true,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-201": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-202": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-203": {
+      "question": false,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-204": {
+      "question": true,
+      "complex": true,
+      "unsure": false,
+      "note": ""
+    },
+    "lv-205": {
+      "question": false,
+      "complex": false,
+      "unsure": false,
+      "note": ""
+    }
+  }
+}

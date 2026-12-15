@@ -1,0 +1,207 @@
+# Draft messages, English. One message per line: category|text
+# With history: category|A: earlier|B: earlier|current message (sent by the other person)
+# Categories (for balance only, never shown to annotators):
+#   st small talk, pl plain statement, q question, qi question without "?",
+#   rq rhetorical question, t complex term, ct everyday "technical" word,
+#   d "what is X" question, qt question with a complex term, fu follow-up that needs the history,
+#   mx work slang mixed with English (Russian and Latvian files)
+st|hey
+st|Morning!
+st|haha yes
+st|ok cool
+st|Thank you so much
+st|np
+st|Sounds good
+st|lol same
+st|Good night
+st|Talk later
+st|Sure thing
+st|Congrats!!
+st|omg
+st|yep
+st|Cheers mate
+st|Have a great weekend
+st|Nice one
+st|alright
+st|Take care
+st|Love that
+st|Bless you
+st|Fair enough
+st|Hahaha no way
+st|🙂
+st|Got it, thanks
+pl|I'm stuck in traffic, will be 10 minutes late
+pl|Just got back from the gym
+pl|The meeting moved to Thursday
+pl|My mum is visiting this weekend
+pl|I finally finished the book you recommended
+pl|It's been raining all day here
+pl|We ordered pizza for dinner
+pl|The kids are asleep finally
+pl|I left my umbrella at your place
+pl|Train was cancelled again
+pl|I'm going to bed early tonight
+pl|The new cafe on the corner is really good
+pl|My phone battery is almost dead
+pl|I passed the driving test!
+pl|Work was exhausting today
+pl|The package arrived this morning
+pl|I'll call you after lunch
+pl|We're painting the kitchen blue
+pl|The cat knocked over my plant again
+pl|Our flight lands at 7
+pl|I'm cooking lasagna tonight
+pl|Sorry, I was in a meeting
+pl|The concert was amazing
+pl|I booked the tickets for Saturday
+pl|My laptop is finally fixed
+pl|Shop closes at 8 today
+pl|I'm at the pharmacy now
+pl|Dad says hi
+pl|Tomorrow I start the new job
+pl|The heating is broken again
+pl|I've been learning to play guitar
+pl|We need more milk
+pl|Bus 22 doesn't stop there anymore
+pl|I sent you the photos from the trip
+pl|My sister had a baby girl yesterday
+q|Are you coming to the party on Friday?
+q|What time does the movie start?
+q|Can you pick up bread on the way home?
+q|How was your exam?
+q|Where did you park the car?
+q|Did you feed the dog?
+q|What's the capital of Canada?
+q|How long do you boil an egg for a soft yolk?
+q|Who won the match last night?
+q|Do you have the charger?
+q|When is your dentist appointment?
+q|Which train should I take to the airport?
+q|How tall is Mount Everest?
+q|Can I borrow your drill this weekend?
+q|What should we get Anna for her birthday?
+q|Is the pool open on Sundays?
+q|How many people are coming?
+q|Have you seen my keys?
+q|Why is the sky blue?
+q|What's the password for the wifi?
+q|How do I get to your place from the station?
+q|Did you like the movie?
+q|How much was the hotel?
+q|Should I bring anything?
+q|Is it going to rain tomorrow?
+q|Where do you want to eat?
+q|How old is your brother now?
+q|When does the shop open?
+q|What year did the Berlin Wall fall?
+q|Do penguins have knees?
+q|Could you send me the address?
+q|Who's driving tonight?
+q|How do you say thank you in Japanese?
+q|Are we still on for tennis?
+q|How far is it to the beach?
+qi|I wonder if the bakery is open on Mondays
+qi|Let me know when you get home
+qi|Not sure what time the bus leaves
+qi|Tell me how the interview went
+qi|wanna grab a coffee later
+qi|r u free tmrw
+qi|Any idea how to get red wine out of a carpet
+qi|I'd love to know what you think about the plan
+qi|you coming or not
+qi|Can't remember how many eggs go into pancakes
+qi|Wondering whether to take the job or not, what would you do
+qi|tell me ur address pls
+qi|Do let me know if you need a lift
+qi|Curious how long the drive takes
+qi|Need to know by tonight if you're in
+rq|Who even does that?
+rq|Can you believe this weather?
+rq|Why does this always happen to me?
+rq|Isn't it ironic?
+rq|What could possibly go wrong
+rq|Who cares, right?
+rq|How hard can it be?
+rq|Are you kidding me?!
+t|The doctor said my ferritin is low
+t|We're moving the backend to Kubernetes next quarter
+t|Our app finally passed the SOC 2 audit
+t|The lawyer mentioned something about a force majeure clause
+t|My grandma has macular degeneration
+t|I'm reading about quantum entanglement
+t|They found a race condition in the payment service
+t|The bank offered me a variable-rate mortgage tied to EURIBOR
+t|We use sharding to split the database
+t|My knee MRI showed a meniscus tear
+t|The company did a reverse stock split
+t|The plants have chlorosis, the leaves are yellow
+t|I'm learning about Bayesian inference
+t|Our API uses OAuth 2.0 with PKCE
+t|She has celiac disease so no gluten
+t|The startup is doing a SAFE round
+t|The car needs a new catalytic converter
+t|My dog got diagnosed with hip dysplasia
+t|We switched to event sourcing for the orders
+t|The judge issued an injunction
+t|The bread needs a longer autolyse
+t|Our ETF tracks the MSCI World
+t|The building has asbestos insulation
+t|I got a vasovagal reaction during the blood test
+t|The model overfits on the training data
+t|The contract has a non-compete clause for two years
+t|My tomato plants have blossom end rot
+t|We added a CDN in front of the site
+t|The doctor prescribed a statin for my cholesterol
+t|The ship uses an LNG engine
+ct|I'll send you the PDF tonight
+ct|My email is not working
+ct|Just restart the router
+ct|Download the app and log in
+ct|I'll text you the link
+ct|The Wi-Fi is slow today
+ct|Put it in the shared Google Drive folder
+ct|My phone needs an update
+ct|I posted it on Instagram
+ct|Charge the laptop first
+d|What is a blockchain?
+d|What does GDPR mean?
+d|What's an index fund?
+d|What is a microservice?
+d|What exactly is tinnitus?
+d|What's a Roth IRA?
+d|What does idempotent mean?
+d|What is sous vide?
+d|What's a VPN?
+d|What is a black hole?
+d|What's a escrow account
+d|What is herd immunity?
+d|whats a hash function
+d|Can you explain what a deductible is?
+d|What does "amortization" mean?
+qt|Should I worry if my TSH is 6?
+qt|Is a 401k better than an IRA for me?
+qt|Can I run Docker on a Raspberry Pi?
+qt|Does ibuprofen interact with SSRIs?
+qt|Would a heat pump work in our old house?
+qt|Should we use GraphQL or REST for the new app?
+qt|Is it safe to take melatonin every night?
+qt|Do you think the Fed will cut rates?
+qt|Can a landlord keep the security deposit for normal wear and tear?
+qt|Is my RAM the bottleneck or the GPU?
+qt|Did they fix the memory leak in the parser?
+qt|Is the PSA test reliable?
+fu|A: I ran 13 km this morning|B: Wow nice|How long did it take?
+fu|A: We're moving to Kubernetes|Why?
+fu|A: Got the job offer from the bank!|B: Congrats!!|What's the salary?
+fu|A: My cousin has lupus|B: Oh no|What does that mean exactly?
+fu|A: The trip to Rome was amazing|When did you get back?
+fu|B: I bought a new car|A: Which one?|B: A Tesla Model 3|how much was it
+fu|A: We had to cancel the wedding venue|why
+fu|B: Did you see the Eiffel Tower?|A: Yes, from the hotel window|When was it built?
+fu|A: I'm learning Rust|B: Cool|is it hard?
+fu|A: Our team uses Scrum|What's a sprint then?
+fu|B: I'm thinking of buying an air fryer|A: I have one|is it worth it?
+fu|A: The doctor said it's tachycardia|B: Is that serious?|A: Not really, she said|so what is it?
+fu|A: We switched the queue to Kafka|B: Did it help?|A: Yes, way fewer lost events|And how long did the migration take?
+fu|A: I bought shares of Nvidia|B: When?|A: In January|Are they up?
+fu|A: Meet at the usual place?|where's that again
