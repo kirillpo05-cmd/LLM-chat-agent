@@ -1,0 +1,5 @@
+# Tests and evaluation scripts, on top of the app's own requirements.
+-r requirements.txt
+pytest
+# Only for evaluate_baseline.py (semantic similarity); downloads PyTorch, several GB.
+sentence-transformers>=2.2.0

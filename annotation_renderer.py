@@ -25,4 +25,15 @@ class AnnotationRenderer:
             "question_answer": llm_result.get("question_answer", ""),
             "complex_content": llm_result.get("has_complex_content", False),
             "complex_content_answer": llm_result.get("complex_content_answer", ""),
+            # Terms explained in complex_content_answer, for highlighting them in the message.
+            "terms": self._terms(llm_result),
         }
+
+    @staticmethod
+    def _terms(llm_result: dict) -> list:
+        if not llm_result.get("has_complex_content"):
+            return []
+        terms = llm_result.get("explained_terms")
+        if not isinstance(terms, list):
+            return []
+        return [t.strip() for t in terms if isinstance(t, str) and t.strip()]
