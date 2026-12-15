@@ -111,7 +111,13 @@ python evaluate_baseline.py   # trains baseline, computes metrics -> validation_
 
 ## 🚀 Getting started
 
-**Prerequisites:** Python 3.10+ and an API key for at least one of the providers: OpenRouter, Groq (free tier works) or Fireworks AI. Each additional key adds a fallback.
+**Prerequisites:** Python 3.10+ and either [Ollama](https://ollama.com) with a local model (free, default) or an API key for OpenRouter, Groq or Fireworks AI.
+
+Local model, no API costs:
+
+```bash
+ollama pull qwen3.5:4b
+```
 
 ```bash
 git clone https://github.com/kirillpo05-cmd/LLM-chat-agent.git
@@ -123,10 +129,12 @@ source venv/bin/activate        # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Create a `.env` file in the project root (see `.env.example`):
+Optionally create a `.env` file in the project root (see `.env.example`). Providers are tried in the order of `LLM_PROVIDERS`; the default is `ollama` only, so nothing is paid for. To use the cloud model, set for example `LLM_PROVIDERS=openrouter` or `LLM_PROVIDERS=ollama,openrouter`:
 
 ```
-OPENROUTER_API_KEY=your_api_key_here
+OLLAMA_MODEL=qwen3.5:4b
+LLM_PROVIDERS=ollama
+LLM_ASSISTED_CHAT_MESSENGER=your_openrouter_key_here
 GROQ_API_KEY=your_api_key_here
 FIREWORKS_API_KEY=your_api_key_here
 ```
