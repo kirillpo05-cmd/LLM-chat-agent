@@ -1,0 +1,108 @@
+name: Prompt regression
+
+# Runs the local model on a fixed evaluation set (eval/ci_set.json) and fails if F1
+# drops below the baseline (eval/ci_baseline.json). The model runs on the CPU of the
+# GitHub runner: no API keys, no cost, about 45 minutes per run.
+#
+# The job always runs, so it can be a required check for merging; when a pull request
+# does not touch the prompt or the analysis code, it finishes in seconds.
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      update_baseline:
+        description: "Record a new baseline on this machine instead of checking"
+        type: boolean
+        default: false
+
+concurrency:
+  group: prompt-regression-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  OLLAMA_MODEL: qwen3.5:4b
+  OLLAMA_MODELS: /home/runner/ollama-models
+
+jobs:
+  prompt-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check whether the prompt or the analysis code changed
+        id: changes
+        run: |
+          case "${{ github.event_name }}" in
+            pull_request) range="${{ github.event.pull_request.base.sha }}...${{ github.sha }}" ;;
+            push)         range="${{ github.event.before }}..${{ github.sha }}" ;;
+            *)            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0 ;;
+          esac
+          if ! changed=$(git diff --name-only $range 2>/dev/null); then
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0   # e.g. the first push of a branch
+          fi
+          echo "$changed"
+          pattern='^(prompts/|eval/|eval_prompt\.py|llm_processor\.py|preprocessing\.py|context_window\.py|config\.py|\.github/workflows/prompt-regression\.yml)'
+          if echo "$changed" | grep -Eq "$pattern"; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+            echo "Nothing that affects the model's answers changed: check skipped." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.changes.outputs.run == 'true'
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install Python dependencies
+        if: steps.changes.outputs.run == 'true'
+        run: pip install -r requirements.txt
+
+      - name: Cache the model
+        if: steps.changes.outputs.run == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.OLLAMA_MODELS }}
+          key: ollama-${{ env.OLLAMA_MODEL }}
+
+      - name: Install and start Ollama
+        if: steps.changes.outputs.run == 'true'
+        run: |
+          curl -fsSL https://ollama.com/install.sh | sh
+          # The installer starts a system service; run our own server instead,
+          # so the models are stored in the cached folder.
+          sudo systemctl stop ollama || true
+          mkdir -p "$OLLAMA_MODELS"
+          nohup ollama serve > ollama.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:11434/api/tags > /dev/null && break
+            sleep 2
+          done
+          ollama pull "$OLLAMA_MODEL"
+
+      - name: Run the prompt regression check
+        if: steps.changes.outputs.run == 'true'
+        run: |
+          if [ "${{ inputs.update_baseline }}" = "true" ]; then
+            python eval_prompt.py --update-baseline --report eval-report.json
+          else
+            python eval_prompt.py --report eval-report.json
+          fi
+
+      - name: Upload the answers
+        if: always() && steps.changes.outputs.run == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: prompt-regression-report
+          path: |
+            eval-report.json
+            eval/ci_baseline.json
+            ollama.log
+          if-no-files-found: ignore

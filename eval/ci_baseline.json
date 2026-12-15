@@ -1,0 +1,7 @@
+{
+  "f1_question": 1.0,
+  "f1_complex": 1.0,
+  "failed": 0,
+  "tolerance": 0.02,
+  "model": "qwen3.5:4b"
+}
