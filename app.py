@@ -35,9 +35,9 @@ def send():
     # TODO: preprocess the incoming message
     processed = preprocessor.process(message)
 
-    # TODO: add message to history and build the context window
+    # Build the context from earlier messages only, then add this one to the history
+    context = context_builder.build_context(processed, sender)
     context_builder.add_message(sender, message)
-    context = context_builder.build_context(processed)
 
     # TODO: send context to the LLM for analysis
     llm_result = llm_processor.analyze(context)

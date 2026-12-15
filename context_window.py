@@ -24,11 +24,11 @@ class ContextWindowBuilder:
         # Store the raw message; preprocessing happens only for the current message.
         self._history.append({"sender": sender, "message": message})
 
-    def build_context(self, processed_message: str) -> list:
+    def build_context(self, processed_message: str, sender: str = "current") -> list:
         # Chronological history (oldest first), with the current preprocessed
         # message appended at the end.
         context = list(self._history)
-        context.append({"sender": "current", "message": processed_message})
+        context.append({"sender": sender, "message": processed_message})
         return context
 
 
