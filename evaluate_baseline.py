@@ -87,15 +87,25 @@ def main():
     llm_results = load_llm_results()
     llm_test_map = {r["id"]: r for r in llm_results if r["id"] in test_ids}
 
-    test_records = [dataset[i] for i in test_idx]
+    # llm_results.json may cover only part of the dataset (evaluate_llm.py --limit).
+    test_records = [dataset[i] for i in test_idx if record_ids[i] in llm_test_map]
+    if not test_records:
+        raise SystemExit(f"{LLM_RESULTS_PATH} has no messages from the test set; run evaluate_llm.py first.")
+    if len(test_records) < len(test_idx):
+        print(
+            f"NOTE: LLM metrics use {len(test_records)} of {len(test_idx)} test messages "
+            f"(the rest are missing from {LLM_RESULTS_PATH}); baseline metrics use all of them."
+        )
+    llm_hq_true = [r["has_question"] for r in test_records]
+    llm_hc_true = [r["has_complex_content"] for r in test_records]
     llm_hq_pred = [llm_test_map[r["id"]]["predicted_has_question"] for r in test_records]
     llm_hc_pred = [llm_test_map[r["id"]]["predicted_has_complex_content"] for r in test_records]
     llm_test_records = [llm_test_map[r["id"]] for r in test_records]
 
     baseline_hq_metrics = compute_metrics(test_hq_true, baseline_hq_pred)
     baseline_hc_metrics = compute_metrics(test_hc_true, baseline_hc_pred)
-    llm_hq_metrics = compute_metrics(test_hq_true, llm_hq_pred)
-    llm_hc_metrics = compute_metrics(test_hc_true, llm_hc_pred)
+    llm_hq_metrics = compute_metrics(llm_hq_true, llm_hq_pred)
+    llm_hc_metrics = compute_metrics(llm_hc_true, llm_hc_pred)
 
     print("Loading sentence-transformers model...")
     model = SentenceTransformer("all-MiniLM-L6-v2")
@@ -114,7 +124,7 @@ def main():
         f"{baseline_hq_metrics['f1']:.2f}"
     )
     print(
-        f"{'LLM (Llama 3.3):':<18s} "
+        f"{'LLM:':<18s} "
         f"{llm_hq_metrics['precision']:<10.2f}"
         f"{llm_hq_metrics['recall']:<8.2f}"
         f"{llm_hq_metrics['f1']:.2f}"
@@ -129,7 +139,7 @@ def main():
         f"{baseline_hc_metrics['f1']:.2f}"
     )
     print(
-        f"{'LLM (Llama 3.3):':<18s} "
+        f"{'LLM:':<18s} "
         f"{llm_hc_metrics['precision']:<10.2f}"
         f"{llm_hc_metrics['recall']:<8.2f}"
         f"{llm_hc_metrics['f1']:.2f}"

@@ -1,0 +1,5238 @@
+{
+  "summaries": [
+    {
+      "model": "ollama:qwen3.5:4b",
+      "messages": 76,
+      "failed": 0,
+      "f1_question": 0.9855072463768116,
+      "f1_complex": 0.96875,
+      "median_seconds": 11.030409574508667,
+      "p90_seconds": 14.697933912277222,
+      "usd_per_1000": 0.0,
+      "f1_question_english": 0.9743589743589743,
+      "f1_complex_english": 0.9743589743589743,
+      "f1_question_multilingual": 1.0,
+      "f1_complex_multilingual": 0.96
+    },
+    {
+      "model": "ollama:llama3.2:3b",
+      "messages": 76,
+      "failed": 0,
+      "f1_question": 0.9855072463768116,
+      "f1_complex": 0.9,
+      "median_seconds": 6.3817994594573975,
+      "p90_seconds": 9.997167825698853,
+      "usd_per_1000": 0.0,
+      "f1_question_english": 1.0,
+      "f1_complex_english": 0.8888888888888888,
+      "f1_question_multilingual": 0.9655172413793104,
+      "f1_complex_multilingual": 0.9166666666666666
+    },
+    {
+      "model": "ollama:llama3.1:8b",
+      "messages": 76,
+      "failed": 0,
+      "f1_question": 0.9552238805970149,
+      "f1_complex": 0.9846153846153847,
+      "median_seconds": 18.248237013816833,
+      "p90_seconds": 29.51095962524414,
+      "usd_per_1000": 0.0,
+      "f1_question_english": 0.9473684210526315,
+      "f1_complex_english": 1.0,
+      "f1_question_multilingual": 0.9655172413793104,
+      "f1_complex_multilingual": 0.96
+    },
+    {
+      "model": "gemini:gemini-3.1-flash-lite",
+      "messages": 76,
+      "failed": 2,
+      "f1_question": 0.9552238805970149,
+      "f1_complex": 1.0,
+      "median_seconds": 1.8638651371002197,
+      "p90_seconds": 7.105318307876587,
+      "usd_per_1000": 0.0,
+      "f1_question_english": 0.9743589743589743,
+      "f1_complex_english": 1.0,
+      "f1_question_multilingual": 0.9285714285714286,
+      "f1_complex_multilingual": 1.0
+    }
+  ],
+  "details": {
+    "ollama:qwen3.5:4b": [
+      {
+        "message": "Hey, how are you doing today?",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.594499111175537,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What time does the meeting start?",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.661189794540405,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Did you finish the report?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.718228816986084,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have finished the report.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Are you coming to the party tonight?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.94238805770874,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you are coming to the party tonight.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Can you send me the file?",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.81586742401123,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to receive a file.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Do you want to grab lunch?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.707810878753662,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you want to have lunch.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "When does the train arrive?",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.553877592086792,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Have you seen my keys?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.735249042510986,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have seen their keys.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Is the office open tomorrow?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.780547618865967,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if the office will be open tomorrow.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Who is coming to the meeting?",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.636316776275635,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know who is attending the meeting.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The server uses a REST API to handle requests.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.275421619415283,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A REST API is a method for computers to communicate using standard web requests."
+      },
+      {
+        "message": "We need to implement OAuth2 for authentication.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.72514009475708,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "OAuth2 is an open standard for authorization that allows third-party applications to access user data without sharing passwords."
+      },
+      {
+        "message": "The platypus is a monotreme native to Australia.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.585204839706421,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A monotreme is a mammal that lays eggs instead of giving birth to live young."
+      },
+      {
+        "message": "The deployment uses a Docker container.",
+        "set": "english",
+        "answered": true,
+        "seconds": 12.203933715820312,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A Docker container is a lightweight, standalone package that includes everything needed to run a software application, including code and runtime."
+      },
+      {
+        "message": "We are migrating to a microservices architecture.",
+        "set": "english",
+        "answered": true,
+        "seconds": 12.087965726852417,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A microservices architecture is a design pattern where an application is built from many small, independent services that communicate over a network."
+      },
+      {
+        "message": "JWT tokens are used for session management.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.772711038589478,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "JWT tokens are a type of digital token used to verify the identity and permissions of users in applications."
+      },
+      {
+        "message": "The axolotl is a neotenic salamander found in Mexico.",
+        "set": "english",
+        "answered": true,
+        "seconds": 13.250363111495972,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Neoteny is a condition where an animal retains juvenile features into adulthood; the axolotl keeps its larval gills and appearance throughout its life."
+      },
+      {
+        "message": "The pipeline uses CI/CD for automated testing.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.744753122329712,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "CI/CD is a software development practice that automates the testing and deployment of code changes."
+      },
+      {
+        "message": "We are using Kubernetes for container orchestration.",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.115782022476196,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kubernetes is a system for managing groups of containers in production environments."
+      },
+      {
+        "message": "The LLM was fine-tuned on domain-specific data.",
+        "set": "english",
+        "answered": true,
+        "seconds": 12.194222927093506,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Fine-tuning is a process where an existing model is trained further on specific data to improve its performance for particular tasks."
+      },
+      {
+        "message": "What does REST API mean exactly?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.860730409622192,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "REST API stands for Representational State Transfer and is a standard way for web services to communicate using HTTP methods.",
+        "complex_content_answer": "A REST API is an architectural style that uses HTTP requests (like GET, POST) to access and manipulate data on a server."
+      },
+      {
+        "message": "Can you explain what JWT authentication is?",
+        "set": "english",
+        "answered": true,
+        "seconds": 12.544516563415527,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "JWT authentication uses a token to verify identity without sending passwords.",
+        "complex_content_answer": "A JWT is a self-contained digital token that includes the user's identity and other data."
+      },
+      {
+        "message": "What is a microservices architecture?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.187856674194336,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a design pattern where an application is built from many small, independent services that communicate over a network.",
+        "complex_content_answer": "A microservices architecture is a way of building software using many small, independent services instead of one large program."
+      },
+      {
+        "message": "How does OAuth2 work for login?",
+        "set": "english",
+        "answered": true,
+        "seconds": 13.498051404953003,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "OAuth2 is a protocol that allows users to grant third-party apps access to their data without sharing passwords.",
+        "complex_content_answer": "OAuth2 is an authorization framework used to manage user permissions and secure API access."
+      },
+      {
+        "message": "What is the difference between SQL and NoSQL?",
+        "set": "english",
+        "answered": true,
+        "seconds": 16.790485858917236,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "SQL is a structured query language for relational databases that uses tables and fixed schemas, while NoSQL is used for non-relational data storage with flexible schemas.",
+        "complex_content_answer": "SQL stands for Structured Query Language; NoSQL stands for Not Only SQL. SQL manages data in rigid table structures, whereas NoSQL handles diverse data types without requiring a fixed schema."
+      },
+      {
+        "message": "How does backpropagation work in neural networks?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.04854130744934,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Backpropagation calculates how changes to weights affect the output by moving errors backward from the final layer to earlier layers.",
+        "complex_content_answer": "Backpropagation is a method used in neural networks to adjust internal parameters based on prediction errors."
+      },
+      {
+        "message": "What does LLM stand for and how does it work?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.697933912277222,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "LLM stands for Large Language Model; it is a type of artificial intelligence that uses deep learning to process and generate human-like text.",
+        "complex_content_answer": "An LLM is a sophisticated AI system trained on vast amounts of data to understand language patterns and generate coherent responses."
+      },
+      {
+        "message": "How much does a platypus weigh?",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.327284336090088,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "A platypus typically weighs between 1.5 and 2 kilograms.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What is Kubernetes used for?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.037909984588623,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Kubernetes is a system for automating the deployment, scaling, and management of containerized applications.",
+        "complex_content_answer": "Kubernetes is an open-source platform that manages groups of containers on multiple servers to ensure they run reliably and efficiently."
+      },
+      {
+        "message": "How does TLS encryption protect data?",
+        "set": "english",
+        "answered": true,
+        "seconds": 13.82738733291626,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "TLS encrypts data by scrambling it so only the intended recipient can read it, and it verifies identities to prevent impersonation.",
+        "complex_content_answer": "TLS is a security protocol that uses encryption and digital certificates to secure communication over a network."
+      },
+      {
+        "message": "I just got back from the store.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.671099662780762,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks for letting me know!",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.59120225906372,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.598511219024658,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Okay, sounds good.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.699721336364746,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I will be there at 5.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.71516728401184,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Good morning!",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.595763444900513,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I had a great weekend.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.66183614730835,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The weather is nice today.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.613081693649292,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I am running a bit late.",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.663303136825562,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Got it, thank you!",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.582660675048828,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ok",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.58730936050415,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks a lot!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.733903884887695,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "lol",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.576997995376587,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.628786087036133,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ок",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.637804508209229,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Спасибо большое",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.565721988677979,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ладно, договорились",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.663771152496338,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ага, понял",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.846461534500122,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Paldies!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.844706296920776,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Labi, sapratu",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.826127052307129,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Uz redzēšanos",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.94221544265747,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "👍",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 0.0,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Я уже дома, всё нормально",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.693149089813232,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Es būšu mājās pēc stundas",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.820083618164062,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I left the keys on the table",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.712024450302124,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Сколько ты пробежал?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.749669551849365,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User B пробежал 13 километров сегодня.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Интересно, во сколько завтра начинается",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.712515354156494,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ты придёшь вечером",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 11.09610104560852,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Отправитель хочет знать, придёте ли вы вечером.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Kad būs sapulce?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 11.598182916641235,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Sūtītājs vēlas zināt, kad būs sapulce.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Vai tu vari atsūtīt failu?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 11.587954044342041,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Sūtītājs vēlas, lai jūs nosūtītu failu.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I wonder when the store closes",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.567514657974243,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know when the store closes.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "when was it built",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 12.161745071411133,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The Eiffel Tower was built from 1887 to 1889 for the World's Fair in Paris.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Мы переходим на микросервисную архитектуру",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 13.939995288848877,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Микросервисная архитектура — это подход к разработке программного обеспечения, при котором система состоит из множества небольших независимых служб, которые общаются друг с другом через сеть."
+      },
+      {
+        "message": "Врач сказал, что у меня тахикардия",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 11.314740419387817,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Тахикардия — это учащенное сердцебиение."
+      },
+      {
+        "message": "Mēs pārejam uz mikroservisu arhitektūru.",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 16.349242448806763,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Mikroservisu arhitektūra ir datu apmaiņas modelis, kurā sistēma sastāv no daudzām neatkarīgām daļām (mikroservisiem), kuras sadarbojas caur viegliem protokoliem."
+      },
+      {
+        "message": "Ārsts teica, ka man ir aritmija",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 13.017522096633911,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Aritmija ir sirdsdarbības traucējums, kad sirds sitas nevis regulāri."
+      },
+      {
+        "message": "We migrated the queue to Kafka",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 11.380120277404785,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kafka is a distributed streaming platform used for processing data in real time."
+      },
+      {
+        "message": "The axolotl regrows its limbs",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 12.007599592208862,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "The axolotl is a type of salamander known for its ability to regenerate lost limbs."
+      },
+      {
+        "message": "Что такое Kubernetes?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 16.492894649505615,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Kubernetes — это система для автоматического развертывания, масштабирования и управления контейнеризированными приложениями.",
+        "complex_content_answer": "Kubernetes (часто сокращается как K8s) — это открытая платформа для оркестрации контейнеров, которая позволяет автоматически управлять множеством контейнеров на нескольких серверах."
+      },
+      {
+        "message": "А что значит идемпотентность?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 15.126908540725708,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Идемпотентность — это свойство операции или объекта, результат которого не меняется при повторном выполнении.",
+        "complex_content_answer": "Идемпотентность означает, что повторное выполнение действия дает тот же результат, что и его первое выполнение."
+      },
+      {
+        "message": "Kas ir mākoņdatošana?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 20.982108116149902,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Mākoņdatošana ir datu uzglabāšana un apstrāde, kas tiek veikta caur internetu, izmantojot serverus, kas atrodas dažādās vietās pasaulē.",
+        "complex_content_answer": "Mākoņdatošana (cloud computing) ir tehnoloģija, kurā datoru resursi un datu glabāšana tiek nodrošināti caur internetu, nevis lokālā hardvera iekšpusē."
+      },
+      {
+        "message": "Man ārsts izrakstīja antikoagulantus, vai tas ir bīstami?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 18.88593029975891,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Antikoagulanti ir zāles, kas izraisa asins retināšanu un var būt bīstamas, ja tās lieto nepareizi vai bez ārsta uzraudzības.",
+        "complex_content_answer": "Antikoagulanti ir zāles, kas iedarbojas uz asins recēšanu; bieži vien tās sauc par 'asinsretinātājiem'."
+      },
+      {
+        "message": "What is gRPC?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 13.592134714126587,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "gRPC is a high-performance remote procedure call framework used for building services.",
+        "complex_content_answer": "gRPC is a protocol that uses HTTP/2 and Protocol Buffers to define service interfaces and transmit data efficiently."
+      },
+      {
+        "message": "Do you know what a Bloom filter is?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.941445112228394,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A Bloom filter is a probabilistic data structure used to test whether an element is a member of a set.",
+        "complex_content_answer": "A Bloom filter is a space-efficient probabilistic data structure that uses bit manipulation to determine if an item exists in a set."
+      },
+      {
+        "message": "А зачем?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 13.894840478897095,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Отправитель хочет узнать причину перехода на Kubernetes.",
+        "complex_content_answer": "Kubernetes — это система управления контейнеризированными приложениями, которая позволяет автоматически развертывать, масштабировать и поддерживать их работу."
+      },
+      {
+        "message": "why?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.964718103408813,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know why User B quit their job today.",
+        "complex_content_answer": ""
+      }
+    ],
+    "ollama:llama3.2:3b": [
+      {
+        "message": "Hey, how are you doing today?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.159969329833984,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know how the recipient is doing today.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What time does the meeting start?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.171457290649414,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know what time the meeting starts.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Did you finish the report?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.331934928894043,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have finished the report.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Are you coming to the party tonight?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.250917911529541,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you are coming to the party tonight.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Can you send me the file?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.203136682510376,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you can send the file.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Do you want to grab lunch?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.198572635650635,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you want to grab lunch.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "When does the train arrive?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.024464130401611,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know when the train arrives.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Have you seen my keys?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.164603233337402,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have seen their keys.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Is the office open tomorrow?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.1715407371521,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if the office is open tomorrow.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Who is coming to the meeting?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.199857711791992,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know who is coming to the meeting.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The server uses a REST API to handle requests.",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.480547666549683,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A REST API is an architectural style for designing networked applications."
+      },
+      {
+        "message": "We need to implement OAuth2 for authentication.",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.604984283447266,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "OAuth2 is an open standard for authentication, authorization, and data protection."
+      },
+      {
+        "message": "The platypus is a monotreme native to Australia.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.5455992221832275,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The deployment uses a Docker container.",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.824188470840454,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A Docker container is a lightweight and portable package of software that includes an application and its dependencies."
+      },
+      {
+        "message": "We are migrating to a microservices architecture.",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.047753095626831,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A microservices architecture is a software design approach that structures an application as a collection of small, independent services."
+      },
+      {
+        "message": "JWT tokens are used for session management.",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.695214033126831,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "JWT tokens are used for session management. JWT stands for JSON Web Token, a type of token used to verify the identity of a user in a web application."
+      },
+      {
+        "message": "The axolotl is a neotenic salamander found in Mexico.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.579610109329224,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The pipeline uses CI/CD for automated testing.",
+        "set": "english",
+        "answered": true,
+        "seconds": 8.954700708389282,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "CI/CD stands for Continuous Integration and Continuous Deployment. It is a software engineering practice that aims to improve the speed, quality, and reliability of software releases by automating the build, test, and deployment processes."
+      },
+      {
+        "message": "We are using Kubernetes for container orchestration.",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.15451717376709,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kubernetes is an open-source container orchestration system for automating the deployment, scaling, and management of containerized applications."
+      },
+      {
+        "message": "The LLM was fine-tuned on domain-specific data.",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.836003541946411,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Domain-specific data refers to information or content that is tailored to a specific domain, field, or industry, often used for training or fine-tuning machine learning models."
+      },
+      {
+        "message": "What does REST API mean exactly?",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.205160617828369,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "A REST API is an application programming interface that uses the Representational State of Resource (REST) architectural style to communicate between systems.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Can you explain what JWT authentication is?",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.997167825698853,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "JSON Web Tokens (JWT) are a method of authentication that uses a digital signature to verify the identity of a user.",
+        "complex_content_answer": "JSON Web Tokens (JWT) are a method of authentication that uses a digital signature to verify the identity of a user. They are used to securely transmit information between parties as claimed by the token's issuer."
+      },
+      {
+        "message": "What is a microservices architecture?",
+        "set": "english",
+        "answered": true,
+        "seconds": 8.537063598632812,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A microservices architecture is a software design approach that structures an application as a collection of small, independent services.",
+        "complex_content_answer": "A microservices architecture is a software design approach that structures an application as a collection of small, independent services."
+      },
+      {
+        "message": "How does OAuth2 work for login?",
+        "set": "english",
+        "answered": true,
+        "seconds": 9.570764780044556,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "OAuth2 is an authorization framework that allows users to grant third-party applications limited access to their resources on a service provider's website, without sharing their login credentials.",
+        "complex_content_answer": "OAuth2 is an authorization framework that allows users to grant third-party applications limited access to their resources on a service provider's website, without sharing their login credentials."
+      },
+      {
+        "message": "What is the difference between SQL and NoSQL?",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.403468370437622,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "SQL and NoSQL are two types of database management systems. SQL is a standard language for managing relational databases, while NoSQL is a category of databases that do not use the SQL language.",
+        "complex_content_answer": "SQL stands for Structured Query Language, and it is used to manage relational databases. NoSQL stands for Not Only SQL, and it refers to a variety of databases that do not use the SQL language, such as key-value stores, document-oriented databases, and graph databases."
+      },
+      {
+        "message": "How does backpropagation work in neural networks?",
+        "set": "english",
+        "answered": true,
+        "seconds": 13.559234142303467,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Backpropagation is an algorithm used in neural networks to train them by minimizing the error between predicted and actual outputs. It involves adjusting the weights and biases of the network to reduce the difference between the predicted and actual outputs.",
+        "complex_content_answer": "Backpropagation is an algorithm used in neural networks to train them by minimizing the error between predicted and actual outputs. It involves adjusting the weights and biases of the network to reduce the difference between the predicted and actual outputs. This process is repeated for each layer in the network, allowing the neural network to learn from the data and improve its performance over time."
+      },
+      {
+        "message": "What does LLM stand for and how does it work?",
+        "set": "english",
+        "answered": true,
+        "seconds": 11.858726978302002,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "LLM stands for Large Language Model. It is a type of artificial intelligence designed to process and understand human language, and it works by analyzing vast amounts of text data to learn patterns and relationships in language.",
+        "complex_content_answer": "A Large Language Model is a deep learning algorithm that uses natural language processing to generate human-like text. It is trained on large datasets of text and can be fine-tuned for specific tasks such as question answering, text classification, and language translation."
+      },
+      {
+        "message": "How much does a platypus weigh?",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.12391471862793,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "A platypus weighs between 0.5 and 1.5 kilograms (1.1 to 3.3 pounds).",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What is Kubernetes used for?",
+        "set": "english",
+        "answered": true,
+        "seconds": 8.583980798721313,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Kubernetes is an open-source container orchestration system for automating the deployment, scaling, and management of containerized applications.",
+        "complex_content_answer": "Kubernetes is an open-source container orchestration system for automating the deployment, scaling, and management of containerized applications."
+      },
+      {
+        "message": "How does TLS encryption protect data?",
+        "set": "english",
+        "answered": true,
+        "seconds": 8.396257877349854,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "TLS encryption protects data by encrypting the data in transit, making it unreadable to anyone intercepting the communication.",
+        "complex_content_answer": "TLS encryption uses public-key cryptography to secure data transmitted over the internet, protecting it from eavesdropping and tampering."
+      },
+      {
+        "message": "I just got back from the store.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.447270154953003,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks for letting me know!",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.617256164550781,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.62977147102356,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Okay, sounds good.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.845794439315796,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I will be there at 5.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.868833780288696,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Good morning!",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.431663990020752,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I had a great weekend.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.385606527328491,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The weather is nice today.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.338826656341553,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I am running a bit late.",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.2952494621276855,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Got it, thank you!",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.3381288051605225,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ok",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.9488983154296875,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks a lot!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.311247825622559,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "lol",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.668598413467407,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.290257692337036,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ок",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.531832218170166,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Ок, это просто ответ на вопрос, что за что."
+      },
+      {
+        "message": "Спасибо большое",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.436646938323975,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ладно, договорились",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.317981719970703,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ага, понял",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.480874300003052,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Paldies!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.297820091247559,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Labi, sapratu",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.450500249862671,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Uz redzēšanos",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.549335241317749,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "👍",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 0.0,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Я уже дома, всё нормально",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.359180450439453,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Es būšu mājās pēc stundas",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.516495227813721,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I left the keys on the table",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.348972797393799,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Сколько ты пробежал?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.433015823364258,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User B пробежал 13 километров",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Интересно, во сколько завтра начинается",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.515724182128906,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Отправитель хочет знать, когда завтра начнется.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ты придёшь вечером",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.343113899230957,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Kad būs sapulce?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.56540584564209,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User A vēlas zināt, vai sapulce būs.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Vai tu vari atsūtīt failu?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.925158977508545,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User A vēlas zināt, vai jūs vari atsūtīt failu?",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I wonder when the store closes",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.964188575744629,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know when the store closes.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "when was it built",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 7.015115976333618,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The Eiffel Tower was built from 1887 to 1889 for the World's Fair in Paris.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Мы переходим на микросервисную архитектуру",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.283727407455444,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Микросервисная архитектура — это подход к разработке приложений, в котором каждое приложение является независимым сервисом, обслуживающим определенный функциональный блок."
+      },
+      {
+        "message": "Врач сказал, что у меня тахикардия",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.290081024169922,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "Отправитель хочет знать, что у него есть тахикардия.",
+        "complex_content_answer": "Тахикардия - это(paātrināta sirdsdarbība) - paātrināta sirdsdarbība, kad sirds miera stāvoklī sitas ātrāk nekā parasti."
+      },
+      {
+        "message": "Mēs pārejam uz mikroservisu arhitektūru.",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.08681845664978,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Mikroservisu arhitektūra ir viena no populārākām un efektivākām arhitektūru, kas tiek lieta mikroservisu un mikroservisu apvienotās sistēmās."
+      },
+      {
+        "message": "Ārsts teica, ka man ir aritmija",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 8.430307149887085,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Aritmija ir paātrināta sirdsdarbība, kad sirds miera stāvoklī sitas ātrāk nekā parasti."
+      },
+      {
+        "message": "We migrated the queue to Kafka",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.510185480117798,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kafka is a distributed streaming platform used for building real-time data processing pipelines."
+      },
+      {
+        "message": "The axolotl regrows its limbs",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 7.008066415786743,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An axolotl is a type of salamander that has the unique ability to regrow its limbs."
+      },
+      {
+        "message": "Что такое Kubernetes?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.11370062828064,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Контейнеризированный управляющий системный компонент",
+        "complex_content_answer": "Контейнеризированный управляющий системный компонент — это набор инструментов и технологий для управления и управления контейнерами, которые обеспечивают изоляцию и управление приложениями в контейнерах."
+      },
+      {
+        "message": "А что значит идемпотентность?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.920858144760132,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Идемпотентность - это способность компании распределить ее общую прибыль между акционерами в пропорциональном соотношении, что означает, что каждый акционер получает долю прибыли в зависимости от его доли в общей капитализации компании.",
+        "complex_content_answer": "Идемпотентность - это финансовый инструмент, который позволяет компании распределить ее прибыль между акционерами."
+      },
+      {
+        "message": "Kas ir mākoņdatošana?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.764658451080322,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User A vēlas zināt, kas mākoņdatošana ir.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Man ārsts izrakstīja antikoagulantus, vai tas ir bīstami?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.64405107498169,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "User A vēlas zināt, vai antikoagulantus ir bīstami.",
+        "complex_content_answer": "Antikoagulantus ir medicīnas rīki, kas slēptu vārnu arīkām, lai tās neizveidoju sirds miera stāvokļu."
+      },
+      {
+        "message": "What is gRPC?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 8.100782632827759,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "gRPC is a high-performance RPC framework that provides a flexible way to build scalable and efficient network services.",
+        "complex_content_answer": "gRPC is a high-performance RPC framework that provides a flexible way to build scalable and efficient network services."
+      },
+      {
+        "message": "Do you know what a Bloom filter is?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 9.61122989654541,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A Bloom filter is a data structure used to quickly determine whether an element is a member of a set.",
+        "complex_content_answer": "A Bloom filter is a probabilistic data structure used to quickly determine whether an element is a member of a set, by storing a set of strings and using hash functions to test for membership."
+      },
+      {
+        "message": "А зачем?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.4776833057403564,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Отправитель хочет знать, зачем переходить на Kubernetes?",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "why?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 6.226855754852295,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know why User B quit their job.",
+        "complex_content_answer": ""
+      }
+    ],
+    "ollama:llama3.1:8b": [
+      {
+        "message": "Hey, how are you doing today?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.7942533493042,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What time does the meeting start?",
+        "set": "english",
+        "answered": true,
+        "seconds": 17.71739101409912,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The meeting starts at the time specified in the invitation or announcement.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Did you finish the report?",
+        "set": "english",
+        "answered": true,
+        "seconds": 17.422967433929443,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you finished the report.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Are you coming to the party tonight?",
+        "set": "english",
+        "answered": true,
+        "seconds": 17.742598056793213,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you are coming to the party tonight.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Can you send me the file?",
+        "set": "english",
+        "answered": true,
+        "seconds": 16.724400758743286,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants you to send a file.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Do you want to grab lunch?",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.878915309906006,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "When does the train arrive?",
+        "set": "english",
+        "answered": true,
+        "seconds": 18.6513831615448,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The answer is not in the history, but it is a question about a fact.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Have you seen my keys?",
+        "set": "english",
+        "answered": true,
+        "seconds": 17.114461421966553,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender is asking if you have seen their keys.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Is the office open tomorrow?",
+        "set": "english",
+        "answered": true,
+        "seconds": 19.128369092941284,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The office is open on weekdays, but the sender wants to know if it is open tomorrow.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Who is coming to the meeting?",
+        "set": "english",
+        "answered": true,
+        "seconds": 17.7891583442688,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know who is coming to the meeting.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The server uses a REST API to handle requests.",
+        "set": "english",
+        "answered": true,
+        "seconds": 21.59200119972229,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "REST API is a type of web service that uses HTTP requests to interact with a server, allowing for data exchange between different systems."
+      },
+      {
+        "message": "We need to implement OAuth2 for authentication.",
+        "set": "english",
+        "answered": true,
+        "seconds": 22.113780736923218,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "OAuth2 is a protocol for secure authorization between a client and a server. It allows users to grant access to their data without sharing their login credentials."
+      },
+      {
+        "message": "The platypus is a monotreme native to Australia.",
+        "set": "english",
+        "answered": true,
+        "seconds": 21.79725432395935,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A monotreme is a type of mammal that lays eggs, and Australia is a country in the Southern Hemisphere."
+      },
+      {
+        "message": "The deployment uses a Docker container.",
+        "set": "english",
+        "answered": true,
+        "seconds": 23.30419659614563,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Docker is a software platform that allows developers to package, ship, and run applications in containers. A container is a lightweight and portable way to deploy applications."
+      },
+      {
+        "message": "We are migrating to a microservices architecture.",
+        "set": "english",
+        "answered": true,
+        "seconds": 21.700758934020996,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A microservices architecture is a software design approach where a large application is broken down into smaller, independent services that communicate with each other."
+      },
+      {
+        "message": "JWT tokens are used for session management.",
+        "set": "english",
+        "answered": true,
+        "seconds": 21.584760665893555,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A JWT token is a type of token used for authentication and session management, containing user data and other information in a JSON format."
+      },
+      {
+        "message": "The axolotl is a neotenic salamander found in Mexico.",
+        "set": "english",
+        "answered": true,
+        "seconds": 24.392933130264282,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An axolotl is a type of salamander that is found in Mexico and has the ability to regrow its limbs."
+      },
+      {
+        "message": "The pipeline uses CI/CD for automated testing.",
+        "set": "english",
+        "answered": true,
+        "seconds": 21.150835752487183,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "CI/CD is a development process that automates testing and deployment of software. It stands for Continuous Integration and Continuous Deployment."
+      },
+      {
+        "message": "We are using Kubernetes for container orchestration.",
+        "set": "english",
+        "answered": true,
+        "seconds": 20.045663595199585,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kubernetes is a system for automating the deployment, scaling, and management of containerized applications."
+      },
+      {
+        "message": "The LLM was fine-tuned on domain-specific data.",
+        "set": "english",
+        "answered": true,
+        "seconds": 22.030821323394775,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "LLM stands for Large Language Model, which is a type of artificial intelligence that is trained on a large dataset to generate human-like text."
+      },
+      {
+        "message": "What does REST API mean exactly?",
+        "set": "english",
+        "answered": true,
+        "seconds": 28.659080266952515,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a way for different computer systems to communicate with each other using a standard set of rules.",
+        "complex_content_answer": "REST API is an architectural style for designing networked applications, using a fixed set of operations, such as GET, POST, PUT, and DELETE, to interact with resources on the server."
+      },
+      {
+        "message": "Can you explain what JWT authentication is?",
+        "set": "english",
+        "answered": true,
+        "seconds": 25.23083209991455,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a method of authenticating users by issuing a token that contains their identity and permissions.",
+        "complex_content_answer": "JWT stands for JSON Web Token, which is a token that contains user data and is used for authentication and authorization."
+      },
+      {
+        "message": "What is a microservices architecture?",
+        "set": "english",
+        "answered": true,
+        "seconds": 26.812577962875366,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a software development technique where an application is built as a collection of small, independent services.",
+        "complex_content_answer": "A microservices architecture is a software development technique where an application is built as a collection of small, independent services that communicate with each other."
+      },
+      {
+        "message": "How does OAuth2 work for login?",
+        "set": "english",
+        "answered": true,
+        "seconds": 26.907272577285767,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "OAuth2 is an authorization protocol that allows users to grant third-party applications limited access to their resources without sharing their login credentials.",
+        "complex_content_answer": "OAuth2 is an authorization protocol that allows users to grant third-party applications limited access to their resources without sharing their login credentials."
+      },
+      {
+        "message": "What is the difference between SQL and NoSQL?",
+        "set": "english",
+        "answered": true,
+        "seconds": 36.95572829246521,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "SQL is a language for managing relational databases, while NoSQL is a type of database that does not use a fixed schema.",
+        "complex_content_answer": "SQL stands for Structured Query Language, a programming language designed for managing and manipulating data in relational database management systems. NoSQL, on the other hand, is a type of database that does not use a fixed schema, and instead stores data in a variety of formats such as key-value pairs, documents, or graphs."
+      },
+      {
+        "message": "How does backpropagation work in neural networks?",
+        "set": "english",
+        "answered": true,
+        "seconds": 28.587193965911865,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a method used to train neural networks by adjusting the connection weights to minimize the error between the predicted output and the actual output.",
+        "complex_content_answer": "Backpropagation is a technique used to train neural networks by adjusting the connection weights to minimize the error between the predicted output and the actual output."
+      },
+      {
+        "message": "What does LLM stand for and how does it work?",
+        "set": "english",
+        "answered": true,
+        "seconds": 29.957640886306763,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "LLM stands for Large Language Model. It's a type of artificial intelligence that processes and generates human-like language.",
+        "complex_content_answer": "LLM is a type of artificial intelligence that uses complex algorithms to understand and generate human-like language. It's trained on vast amounts of text data to learn patterns and relationships between words and concepts."
+      },
+      {
+        "message": "How much does a platypus weigh?",
+        "set": "english",
+        "answered": true,
+        "seconds": 27.319238424301147,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "The average adult platypus weighs about 2-3 kilograms.",
+        "complex_content_answer": "A platypus is a type of mammal that lays eggs and has a duck-billed snout, webbed feet, and a venomous spur on its hind legs."
+      },
+      {
+        "message": "What is Kubernetes used for?",
+        "set": "english",
+        "answered": true,
+        "seconds": 23.106502532958984,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is used for container orchestration and management.",
+        "complex_content_answer": "Kubernetes is a container orchestration system for automating the deployment, scaling, and management of containerized applications."
+      },
+      {
+        "message": "How does TLS encryption protect data?",
+        "set": "english",
+        "answered": true,
+        "seconds": 26.766467094421387,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is used to protect data by encrypting it and verifying the identity of the other party.",
+        "complex_content_answer": "TLS encryption is a protocol that uses public key cryptography to secure data in transit. It ensures that data is encrypted and decrypted only by the intended parties."
+      },
+      {
+        "message": "I just got back from the store.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.81444764137268,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks for letting me know!",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.544506549835205,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.179061651229858,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Okay, sounds good.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.581530809402466,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I will be there at 5.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.515297412872314,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Good morning!",
+        "set": "english",
+        "answered": true,
+        "seconds": 15.000605821609497,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I had a great weekend.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.640928745269775,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The weather is nice today.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.436628580093384,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I am running a bit late.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.682417154312134,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Got it, thank you!",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.831755876541138,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ok",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 15.294864892959595,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks a lot!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.956985712051392,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "lol",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 15.476876497268677,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.584667444229126,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ок",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 15.101257085800171,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Спасибо большое",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.388818264007568,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ладно, договорились",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.65605616569519,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ага, понял",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.709100484848022,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Paldies!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.928739309310913,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Labi, sapratu",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.993324518203735,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Uz redzēšanos",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 15.245430707931519,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "👍",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 0.0,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Я уже дома, всё нормально",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.751859426498413,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Es būšu mājās pēc stundas",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.896333694458008,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I left the keys on the table",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.420363903045654,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Сколько ты пробежал?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 18.13073754310608,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User B сегодня пробежал 13 километров.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Интересно, во сколько завтра начинается",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 18.14210867881775,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Начало завтрашнего события не указано.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ты придёшь вечером",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 14.697021722793579,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Kad būs sapulce?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 20.572920560836792,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Sūtītājs vēlas zināt, kad būs sapulce.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Vai tu vari atsūtīt failu?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 18.220945596694946,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Jā, tu vari atsūtīt failu.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I wonder when the store closes",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 18.27552843093872,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The store closes at a specific time, but it's not mentioned here.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "when was it built",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 20.527049779891968,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The Eiffel Tower was built from 1887 to 1889 for the World's Fair in Paris.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Мы переходим на микросервисную архитектуру",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 29.51095962524414,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Микросервисная архитектура — это подход к проектированию программного обеспечения, при котором система разделена на отдельные, независимые сервисы, каждый из которых выполняет конкретную функцию."
+      },
+      {
+        "message": "Врач сказал, что у меня тахикардия",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 21.136337995529175,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Тахикардия — это быстрая сердцебиение, которое происходит при покое."
+      },
+      {
+        "message": "Mēs pārejam uz mikroservisu arhitektūru.",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 31.275050401687622,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Mikroservisu arhitektūra ir programmēšanas modelis, kurā sistēma sadalīta vairākās mazākās komponentās, kas var strādāt neatkarīgi."
+      },
+      {
+        "message": "Ārsts teica, ka man ir aritmija",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 23.850671529769897,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Aritmija ir sirdsdarbības problēma, kad sirds nepareizi saskaras ar plaušu sistēmu."
+      },
+      {
+        "message": "We migrated the queue to Kafka",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 19.335711002349854,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kafka is a distributed streaming platform that helps manage and process large amounts of data."
+      },
+      {
+        "message": "The axolotl regrows its limbs",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 21.08036184310913,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An axolotl is a type of salamander that has the ability to regrow its limbs."
+      },
+      {
+        "message": "Что такое Kubernetes?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 37.552905797958374,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Это система автоматизации управления контейнерами и микросервисами.",
+        "complex_content_answer": "Контейнеризация — это метод организации и управления программным обеспечением, который заключается в упаковывании приложения вместе с его зависимостями в контейнер, который может быть легко развернут, масштабирован и управляем в различных средах."
+      },
+      {
+        "message": "А что значит идемпотентность?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 38.569443225860596,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Это свойство алгоритма или функции, которое гарантирует, что повторное выполнение одного и того же входного набора данных приведет к одному и тому же выходному набору данных.",
+        "complex_content_answer": "Идемпотентность — это свойство алгоритма или функции, которое гарантирует, что повторное выполнение одного и того же входного набора данных приведет к одному и тому же выходному набору данных."
+      },
+      {
+        "message": "Kas ir mākoņdatošana?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 39.8338508605957,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Mākoņdatošana ir metode, kādā mākoņi tiek izveidoti un izmantoti, lai palielinātu saistīto vērtību.",
+        "complex_content_answer": "Mākoņdatošana ir metode, kādā mākoņi tiek izveidoti un izmantoti, lai palielinātu saistīto vērtību."
+      },
+      {
+        "message": "Man ārsts izrakstīja antikoagulantus, vai tas ir bīstami?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 40.73011136054993,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Antikoagulanti ir medikamenti, kas samazina sirds asinīšu slāpekļa saturs, un var būt bīstami, ja tiek lietoti nepareizi.",
+        "complex_content_answer": "Antikoagulanti ir medikamenti, kas samazina sirds asinīšu slāpekļa saturs, un var būt bīstami, ja tiek lietoti nepareizi."
+      },
+      {
+        "message": "What is gRPC?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 24.690793991088867,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a high-performance RPC framework that enables developers to build scalable and efficient APIs.",
+        "complex_content_answer": "gRPC is a modern RPC framework that allows developers to build efficient and scalable APIs, using a variety of programming languages."
+      },
+      {
+        "message": "Do you know what a Bloom filter is?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 25.74212121963501,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "It is a data structure used to test whether an element is a member of a set.",
+        "complex_content_answer": "A Bloom filter is a space-efficient probabilistic data structure that is used to test whether an element is a member of a set."
+      },
+      {
+        "message": "А зачем?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 29.740960121154785,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Кubernetes — это система автоматизации управления контейнерами, которая позволяет легко масштабировать и управлять приложениями.",
+        "complex_content_answer": "Кubernetes — это система автоматизации управления контейнерами, которая позволяет легко масштабировать и управлять приложениями."
+      },
+      {
+        "message": "why?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 16.746037244796753,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User B quit their job today.",
+        "complex_content_answer": ""
+      }
+    ],
+    "gemini:gemini-3.1-flash-lite": [
+      {
+        "message": "Hey, how are you doing today?",
+        "set": "english",
+        "answered": true,
+        "seconds": 4.786756753921509,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender is asking how you are doing today.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "What time does the meeting start?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.4356677532196045,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know the start time of the meeting.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Did you finish the report?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.7599399089813232,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have finished the report.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Are you coming to the party tonight?",
+        "set": "english",
+        "answered": true,
+        "seconds": 6.389453172683716,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you are attending the party tonight.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Can you send me the file?",
+        "set": "english",
+        "answered": false,
+        "seconds": 30.55531406402588,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Do you want to grab lunch?",
+        "set": "english",
+        "answered": true,
+        "seconds": 3.6846392154693604,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender is asking if you would like to go to lunch together.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "When does the train arrive?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.769357681274414,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know the arrival time of the train.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Have you seen my keys?",
+        "set": "english",
+        "answered": true,
+        "seconds": 7.105318307876587,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if you have seen their keys.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Is the office open tomorrow?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.6062953472137451,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know if the office is open tomorrow.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Who is coming to the meeting?",
+        "set": "english",
+        "answered": true,
+        "seconds": 3.933192729949951,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know who is attending the meeting.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The server uses a REST API to handle requests.",
+        "set": "english",
+        "answered": true,
+        "seconds": 14.013565063476562,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A REST API is a set of rules that allows different computer programs to communicate with each other over the internet in a standard way."
+      },
+      {
+        "message": "We need to implement OAuth2 for authentication.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.483686923980713,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "OAuth2 is a standard protocol that allows websites or applications to access information from other services without needing to know your password."
+      },
+      {
+        "message": "The platypus is a monotreme native to Australia.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.5002362728118896,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A monotreme is a type of mammal that lays eggs instead of giving birth to live young."
+      },
+      {
+        "message": "The deployment uses a Docker container.",
+        "set": "english",
+        "answered": true,
+        "seconds": 4.558645248413086,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Docker is a tool that allows developers to package an application and all its necessary parts into a single unit called a container, ensuring it runs the same way on any computer."
+      },
+      {
+        "message": "We are migrating to a microservices architecture.",
+        "set": "english",
+        "answered": true,
+        "seconds": 4.726147413253784,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A microservices architecture is a way of building software as a collection of small, independent services that communicate with each other, rather than as one large, single program."
+      },
+      {
+        "message": "JWT tokens are used for session management.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.338115930557251,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "A JWT, or JSON Web Token, is a compact way to securely transmit information between parties as a JSON object. It is commonly used to verify a user's identity and maintain their logged-in status on a website or application."
+      },
+      {
+        "message": "The axolotl is a neotenic salamander found in Mexico.",
+        "set": "english",
+        "answered": true,
+        "seconds": 4.852002859115601,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An axolotl is a type of salamander that keeps its juvenile features, like external gills, throughout its entire adult life. Neotenic means that an animal reaches sexual maturity while still retaining its larval or juvenile physical characteristics."
+      },
+      {
+        "message": "The pipeline uses CI/CD for automated testing.",
+        "set": "english",
+        "answered": true,
+        "seconds": 8.641426801681519,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "CI/CD stands for Continuous Integration and Continuous Deployment. It is a method to frequently deliver apps to customers by introducing automation into the stages of app development."
+      },
+      {
+        "message": "We are using Kubernetes for container orchestration.",
+        "set": "english",
+        "answered": true,
+        "seconds": 4.786407947540283,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kubernetes is a system for automating the deployment, scaling, and management of containerized applications. Container orchestration is the process of automatically managing the lifecycle of software containers, which are packages that include everything needed to run an application."
+      },
+      {
+        "message": "The LLM was fine-tuned on domain-specific data.",
+        "set": "english",
+        "answered": true,
+        "seconds": 2.9892654418945312,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An LLM is a type of artificial intelligence trained to understand and generate human language. Fine-tuning is the process of taking a pre-trained model and training it further on a specific dataset to improve its performance for a particular task or subject area."
+      },
+      {
+        "message": "What does REST API mean exactly?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.5933866500854492,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A REST API is a set of rules that allows different software programs to communicate with each other over the internet using standard web protocols.",
+        "complex_content_answer": "REST API stands for Representational State Transfer Application Programming Interface. It is a way for computer systems to exchange information by sending requests and receiving data, typically in a format that is easy for both humans and machines to read."
+      },
+      {
+        "message": "Can you explain what JWT authentication is?",
+        "set": "english",
+        "answered": true,
+        "seconds": 2.4252994060516357,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "JWT authentication is a method for verifying user identity by using a compact, URL-safe token that contains claims about the user, which the server can validate without needing to store session data.",
+        "complex_content_answer": "JWT stands for JSON Web Token. It is a standard used to securely transmit information between parties as a JSON object, often used to verify that a user is logged in."
+      },
+      {
+        "message": "What is a microservices architecture?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.998497486114502,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A microservices architecture is an approach to software development where an application is built as a collection of small, independent services that communicate with each other.",
+        "complex_content_answer": "A microservices architecture is an approach to software development where an application is built as a collection of small, independent services that communicate with each other."
+      },
+      {
+        "message": "How does OAuth2 work for login?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.965585470199585,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "OAuth2 allows a user to grant a third-party application access to their resources on another service without sharing their password. It uses access tokens to verify the user's identity and permissions.",
+        "complex_content_answer": "OAuth2 is a standard protocol that allows websites or applications to access information from other services on your behalf without you needing to give them your password."
+      },
+      {
+        "message": "What is the difference between SQL and NoSQL?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.6521000862121582,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "SQL databases are relational and use structured tables with predefined schemas, while NoSQL databases are non-relational and handle unstructured or semi-structured data with flexible schemas.",
+        "complex_content_answer": "SQL is a language used to manage data in structured tables. NoSQL is a type of database designed for flexible data models that do not require fixed table structures."
+      },
+      {
+        "message": "How does backpropagation work in neural networks?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.857593059539795,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Backpropagation is a method used to train neural networks by calculating the gradient of the error function with respect to the network's weights. This information is then used to adjust the weights to minimize the error.",
+        "complex_content_answer": "Backpropagation is an algorithm used to train artificial neural networks by adjusting their internal connections to reduce errors. A neural network is a computer system designed to mimic the way the human brain learns, often used for tasks like image recognition or language translation."
+      },
+      {
+        "message": "What does LLM stand for and how does it work?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.7681984901428223,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "LLM stands for Large Language Model. It is a type of artificial intelligence trained on vast amounts of text data to understand, generate, and manipulate human language by predicting the most likely next word in a sequence.",
+        "complex_content_answer": "An LLM, or Large Language Model, is a computer program trained on massive amounts of text to understand and generate human-like language. It works by identifying patterns in data to predict what words should come next in a sentence."
+      },
+      {
+        "message": "How much does a platypus weigh?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.6223340034484863,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "An adult platypus typically weighs between 0.7 and 2.4 kilograms.",
+        "complex_content_answer": "A platypus is a semi-aquatic mammal native to Australia that lays eggs instead of giving birth to live young."
+      },
+      {
+        "message": "What is Kubernetes used for?",
+        "set": "english",
+        "answered": true,
+        "seconds": 5.1971728801727295,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Kubernetes is an open-source system used to automate the deployment, scaling, and management of containerized applications.",
+        "complex_content_answer": "Kubernetes is a platform for managing software applications that are packaged in containers, which are small, portable units of software that include everything needed to run an application."
+      },
+      {
+        "message": "How does TLS encryption protect data?",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.4936292171478271,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "TLS encryption protects data by creating a secure, encrypted tunnel between a client and a server, ensuring that information cannot be read or tampered with by unauthorized parties during transmission.",
+        "complex_content_answer": "TLS, or Transport Layer Security, is a protocol that provides privacy and data integrity between two communicating computer applications."
+      },
+      {
+        "message": "I just got back from the store.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.580631971359253,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks for letting me know!",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.6315414905548096,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.285947322845459,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Okay, sounds good.",
+        "set": "english",
+        "answered": true,
+        "seconds": 3.312382698059082,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I will be there at 5.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.4788682460784912,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Good morning!",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.4482040405273438,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I had a great weekend.",
+        "set": "english",
+        "answered": true,
+        "seconds": 10.977078437805176,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "The weather is nice today.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.3497669696807861,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I am running a bit late.",
+        "set": "english",
+        "answered": true,
+        "seconds": 1.8701372146606445,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Got it, thank you!",
+        "set": "english",
+        "answered": true,
+        "seconds": 2.964667558670044,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ok",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.5395681858062744,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Thanks a lot!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 3.880856990814209,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "lol",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.3231933116912842,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "See you tomorrow",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 10.216617584228516,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "ок",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.973172903060913,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Спасибо большое",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.4285774230957031,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ладно, договорились",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.6869752407073975,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ага, понял",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.9872980117797852,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Paldies!",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 4.107526063919067,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Labi, sapratu",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.4613020420074463,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Uz redzēšanos",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.4638686180114746,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "👍",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 0.0,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Я уже дома, всё нормально",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.5198132991790771,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Es būšu mājās pēc stundas",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.1668016910552979,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I left the keys on the table",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.2545702457427979,
+        "cost": 0.0,
+        "expected": [
+          false,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Сколько ты пробежал?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.5607900619506836,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "User B пробежал 13 километров.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Интересно, во сколько завтра начинается",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 2.922926187515259,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Отправитель хочет узнать время начала завтрашнего мероприятия.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Ты придёшь вечером",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 3.1698050498962402,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Kad būs sapulce?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.7257468700408936,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Sūtītājs vēlas zināt, kad notiks sapulce.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Vai tu vari atsūtīt failu?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 5.1013572216033936,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "Sūtītājs lūdz jūs atsūtīt failu.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "I wonder when the store closes",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 2.5755536556243896,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender is wondering about the closing time of the store.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "when was it built",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 17.475527048110962,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The Eiffel Tower was built between 1887 and 1889.",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "Мы переходим на микросервисную архитектуру",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.6759586334228516,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Микросервисная архитектура — это способ разработки программного обеспечения, при котором приложение состоит из множества небольших независимых сервисов, каждый из которых выполняет свою отдельную функцию."
+      },
+      {
+        "message": "Врач сказал, что у меня тахикардия",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.4570178985595703,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Тахикардия — это состояние, при котором частота сердечных сокращений в состоянии покоя превышает норму."
+      },
+      {
+        "message": "Mēs pārejam uz mikroservisu arhitektūru.",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.9285414218902588,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Mikroservisu arhitektūra ir programmatūras izstrādes metode, kurā liela lietotne tiek sadalīta mazos, neatkarīgos pakalpojumos, kas sazinās savā starpā."
+      },
+      {
+        "message": "Ārsts teica, ka man ir aritmija",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 2.440068483352661,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Aritmija ir sirds ritma traucējums, kad sirds sitas pārāk ātri, pārāk lēni vai neregulāri."
+      },
+      {
+        "message": "We migrated the queue to Kafka",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.5997984409332275,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "Kafka is a software platform used to handle and process large amounts of real-time data streams between different applications."
+      },
+      {
+        "message": "The axolotl regrows its limbs",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.6904032230377197,
+        "cost": 0.0,
+        "expected": [
+          false,
+          true
+        ],
+        "predicted": [
+          false,
+          true
+        ],
+        "question_answer": "",
+        "complex_content_answer": "An axolotl is a type of salamander that lives in water and is known for its ability to regenerate lost body parts."
+      },
+      {
+        "message": "Что такое Kubernetes?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.540893316268921,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Kubernetes — это система с открытым исходным кодом для автоматизации развертывания, масштабирования и управления контейнеризированными приложениями.",
+        "complex_content_answer": "Kubernetes — это система с открытым исходным кодом для автоматизации развертывания, масштабирования и управления контейнеризированными приложениями."
+      },
+      {
+        "message": "А что значит идемпотентность?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.7821269035339355,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Идемпотентность — это свойство операции, при котором многократное выполнение одного и того же действия дает тот же результат, что и однократное выполнение.",
+        "complex_content_answer": "Идемпотентность — это свойство операции, при котором многократное выполнение одного и того же действия дает тот же результат, что и однократное выполнение."
+      },
+      {
+        "message": "Kas ir mākoņdatošana?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 12.18215537071228,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Mākoņdatošana ir datu glabāšana un apstrāde attālos serveros, nevis tieši jūsu datorā vai tālrunī, ļaujot piekļūt informācijai no jebkuras vietas, izmantojot internetu.",
+        "complex_content_answer": "Mākoņdatošana ir datu glabāšana un apstrāde attālos serveros, nevis tieši jūsu datorā vai tālrunī, ļaujot piekļūt informācijai no jebkuras vietas, izmantojot internetu."
+      },
+      {
+        "message": "Man ārsts izrakstīja antikoagulantus, vai tas ir bīstami?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 3.940722942352295,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "Antikoagulanti ir zāles, kas samazina asins recēšanu, lai novērstu trombu veidošanos. To lietošana ir droša, ja tiek ievēroti ārsta norādījumi, taču tie palielina asiņošanas risku, tāpēc ir svarīgi regulāri uzraudzīt veselības stāvokli.",
+        "complex_content_answer": "Antikoagulanti ir medikamenti, kas padara asinis šķidrākas un kavē trombu veidošanos asinsvados."
+      },
+      {
+        "message": "What is gRPC?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.872389554977417,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "gRPC is a modern, open-source framework that allows different computer programs to communicate with each other efficiently, often used in microservices architecture.",
+        "complex_content_answer": "gRPC is a high-performance framework used for communication between different software services, designed to be fast and efficient by using compact data formats."
+      },
+      {
+        "message": "Do you know what a Bloom filter is?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 1.7188804149627686,
+        "cost": 0.0,
+        "expected": [
+          true,
+          true
+        ],
+        "predicted": [
+          true,
+          true
+        ],
+        "question_answer": "A Bloom filter is a space-efficient data structure used to test whether an element is a member of a set. It may return false positives, meaning it might say an item is in the set when it is not, but it will never return false negatives.",
+        "complex_content_answer": "A Bloom filter is a space-efficient data structure used to test whether an element is a member of a set. It may return false positives, meaning it might say an item is in the set when it is not, but it will never return false negatives."
+      },
+      {
+        "message": "А зачем?",
+        "set": "multilingual",
+        "answered": false,
+        "seconds": 30.58176326751709,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          false,
+          false
+        ],
+        "question_answer": "",
+        "complex_content_answer": ""
+      },
+      {
+        "message": "why?",
+        "set": "multilingual",
+        "answered": true,
+        "seconds": 2.159700632095337,
+        "cost": 0.0,
+        "expected": [
+          true,
+          false
+        ],
+        "predicted": [
+          true,
+          false
+        ],
+        "question_answer": "The sender wants to know the reason why you quit your job.",
+        "complex_content_answer": ""
+      }
+    ]
+  }
+}

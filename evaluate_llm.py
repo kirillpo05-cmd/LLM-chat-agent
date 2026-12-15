@@ -1,3 +1,4 @@
+import argparse
 import json
 import time
 
@@ -7,7 +8,8 @@ from preprocessing import MessagePreprocessor
 
 DATASET_PATH = "dataset_200_with answers.json"
 OUTPUT_PATH = "llm_results.json"
-SLEEP_BETWEEN_REQUESTS = 1.5
+# Pause between requests to cloud providers (rate limits). The local model needs none.
+SLEEP_BETWEEN_CLOUD_REQUESTS = 1.5
 
 
 def build_annotation(llm_result: dict) -> str:
@@ -25,9 +27,34 @@ def build_annotation(llm_result: dict) -> str:
     return ""
 
 
+def parse_args():
+    parser = argparse.ArgumentParser(description="Run the LLM over the labeled dataset.")
+    parser.add_argument(
+        "--limit", type=int, default=None,
+        help="Only the first N messages of each label group (the local model takes ~11 s per message).",
+    )
+    parser.add_argument("--output", default=OUTPUT_PATH, help=f"Where to save results (default: {OUTPUT_PATH}).")
+    return parser.parse_args()
+
+
+def select_records(dataset: list, limit) -> list:
+    """Keep the first `limit` records of each (has_question, has_complex_content) group."""
+    if limit is None:
+        return dataset
+    taken = {}
+    selected = []
+    for record in dataset:
+        group = (record["has_question"], record["has_complex_content"])
+        if taken.get(group, 0) < limit:
+            taken[group] = taken.get(group, 0) + 1
+            selected.append(record)
+    return selected
+
+
 def main():
+    args = parse_args()
     with open(DATASET_PATH, "r", encoding="utf-8") as f:
-        dataset = json.load(f)
+        dataset = select_records(json.load(f), args.limit)
 
     preprocessor = MessagePreprocessor()
     processor = LLMProcessor()
@@ -62,14 +89,16 @@ def main():
             "predicted_answer": predicted_answer,
         })
 
-        if i < len(dataset):
-            time.sleep(SLEEP_BETWEEN_REQUESTS)
+        if processor.last_provider is None:
+            print("  WARNING: no provider answered; this record counts as 'nothing detected'")
+        elif processor.last_provider != "ollama" and i < len(dataset):
+            time.sleep(SLEEP_BETWEEN_CLOUD_REQUESTS)
 
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+    with open(args.output, "w", encoding="utf-8") as f:
         json.dump(results, f, ensure_ascii=False, indent=2)
 
     print(f"\nDone. Records with at least one flag detected: {successful}/{len(dataset)}")
-    print(f"Results saved to {OUTPUT_PATH}")
+    print(f"Results saved to {args.output}")
 
 
 if __name__ == "__main__":
